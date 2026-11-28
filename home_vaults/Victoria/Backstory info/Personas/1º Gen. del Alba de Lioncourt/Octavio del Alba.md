@@ -17,6 +17,10 @@ aliases:
 ---
 Sus padres eran nobles de [[Sinar]]. Murieron la noche del ataque. 
 
+![[07_Octavio_0.1.png]]
+
 ![[07_Octavio_1.1.jpg]]
 
 ![[07_Octavio_2.1.png]]
+
+![[07_Octavio_4.1.png]]

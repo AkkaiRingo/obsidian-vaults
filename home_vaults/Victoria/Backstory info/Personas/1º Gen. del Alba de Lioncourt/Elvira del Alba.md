@@ -17,6 +17,10 @@ aliases:
 ---
 Padres [[Gremio del Noctívago|noctívagos]]. Estaban de misión la noche del ataque. Desaparecidos. 
 
+![[06_Elvira_0.1.png]]
+
 ![[06_Elvira_1.1.jpg]]
 
 ![[06_Elvira_2.1.png]]
+
+![[Pasted image 20261128184911.png]]

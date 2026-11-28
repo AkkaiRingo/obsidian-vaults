@@ -55,7 +55,7 @@ _Artefacto de extracción y contención de corrupción — Orden del Sol Velado_
 - **Seguridad adicional:** Bloqueo mecánico de emergencia y encantamientos de aislamiento.
 - **Uso:** Máquinas de hemodiálisis, instalaciones científicas e investigaciones sobre la maldición.
 
-![[Pasted image 20261126221049.png]]
+![[Pasted image 20261128135242.png]]
 
 # **Legado**
 
@@ -63,90 +63,98 @@ La colaboración entre Ismael y Penélope permitió incorporar los encantamiento
 
 # **Cámaras de Desvelamiento**
 
-![[Pasted image 20261126231752.png]]
+![[Pasted image 20261128144007.png]]
 
 _Instalaciones de purificación alquímica — Orden del Sol Velado_
 
-**Función:** Extraer y neutralizar la corrupción almacenada en los Soles Velados para recuperar su capacidad de almacenamiento y permitir su reutilización.
+**Función:** Extraer y neutralizar la corrupción acumulada en los núcleos de los Soles Velados, restaurando su capacidad de absorción y permitiendo su reutilización.
 
-**Fuente de energía:** Combinación de maquinaria de vapor y energía mágica. La primera alimenta los mecanismos de transmisión, presión y sifonado, mientras que la segunda permite generar campos arcanos y mantener los encantamientos de detección y aislamiento.
+**Fuente de energía:** Combinación de maquinaria de vapor y encantamientos arcanos.
+
+**Fabricación y desarrollo:** Orden del Sol Velado, con la colaboración de la Orden de la Lámpara de la Última Vigilia para la incorporación de la llama sagrada.
 
 ## **Tipos de cámaras**
 
-### **Cámara de Desvelamiento menor**
+|Característica|Cámara menor|Cámara mayor|
+|---|---|---|
+|Artefacto tratado|Sol Velado portátil completo.|Núcleo extraíble del Sol Velado estático.|
+|Estructura|Compacta, sencilla y autónoma.|Instalación industrial de gran capacidad.|
+|Anillos móviles|Utiliza los del propio artefacto.|Dispone de una estructura armilar propia.|
+|Ubicación|Faros repartidos por Svitanie.|Exclusivamente en las bases de la Orden del Sol Velado.|
+|Uso principal|Mantenimiento habitual de los Soles portátiles de los Noctívagos.|Recuperación de núcleos estáticos y tratamiento de grandes cantidades de corrupción.|
 
-- **Uso:** Soles Velados portátiles.
-- **Estructura:** Máquina autónoma y compacta, montada sobre un pedestal que alberga la caldera y los mecanismos de transmisión.
-- **Funcionamiento:** Utiliza los propios anillos del Sol portátil para generar un campo inverso de repulsión.
-- **Seguridad:** Permite liberar el Cierre del Lirio únicamente cuando la cámara está herméticamente sellada y el campo invertido.
+## **Estructura y componentes**
 
-### **Cámara de Desvelamiento mayor**
-
-- **Uso:** Núcleos extraíbles de Soles Velados estáticos.
-- **Estructura:** Instalación industrial de gran tamaño, dotada de una estructura armilar interna equivalente a la de un Sol Velado estático, pero desprovista de núcleo propio.
-- **Funcionamiento:** El núcleo se instala en el centro de los anillos, que generan el campo de repulsión.
-- **Seguridad:** El Lirio de Contención del núcleo solo puede abrirse una vez sellada la cámara.
-
-## **Componentes principales**
+Las cámaras presentan una construcción industrial de hierro, bronce envejecido, cobre y cristal reforzado, con mecanismos de vapor y sistemas de aislamiento arcano.
 
 |Componente|Función|
 |---|---|
-|Cámara de aislamiento|Recinto hermético de cristal reforzado y metales encantados.|
-|Inversor Arcano|Altera las propiedades del campo de atracción, convirtiéndolo en uno de repulsión.|
-|Sifón de corrupción|Conduce la corrupción expulsada hacia el reactor alquímico.|
-|Reactor alquímico|Neutraliza la corrupción mediante tratamientos químicos, térmicos y arcanos.|
-|Circuito de retorno|Devuelve al núcleo la corrupción que no ha podido neutralizarse.|
-|Depósitos de residuos|Recogen y aíslan los subproductos del tratamiento.|
-|Panel de control|Regula y supervisa el funcionamiento de la instalación mediante palancas, válvulas y manómetros.|
+|Cámara de aislamiento|Recinto hermético protegido mediante encantamientos de contención que impiden la propagación de la corrupción.|
+|Inversor Arcano|Invierte las propiedades del campo de atracción generado por los anillos del Sol Velado, provocando la expulsión de la corrupción.|
+|Estructura armilar|Exclusiva de las cámaras mayores. Sustituye los anillos del artefacto estático durante el Desvelamiento.|
+|Llama de la Vigilia|Repele la corrupción expulsada y la dirige hacia el sifón. Su intensidad es regulable.|
+|Sifón de extracción|Conduce la corrupción hasta el reactor alquímico.|
+|Reactor alquímico|Somete la corrupción extraída a un proceso de neutralización.|
+|Sistema de retorno|Devuelve al núcleo la corrupción que no haya podido neutralizarse.|
+|Depósitos de residuos|Dos recipientes independientes, herméticos y extraíbles, destinados a almacenar los residuos inocuos y activos.|
 
-# **Desvelamiento**
+## **Proceso de Desvelamiento**
 
-**Definición:** Procedimiento tecnomágico y alquímico mediante el cual se expulsa y neutraliza la corrupción almacenada en un Sol Velado.
+1. **Aislamiento:** Se introduce el Sol Velado portátil completo o el núcleo estático encapsulado en su Lirio de Contención y se sella herméticamente la cámara.
 
-## **Fases del procedimiento**
+2. **Apertura:** En las cámaras mayores, se abre el Lirio de Contención para exponer el núcleo. En ambas versiones se habilita el movimiento de los anillos.
 
-1. **Aislamiento:** Introducción del Sol portátil o del núcleo estático y sellado hermético de la cámara.
-2. **Inversión:** El Inversor Arcano modifica las propiedades del campo generado por los anillos, provocando la expulsión progresiva de la corrupción.
-3. **Sifonado:** La corrupción expulsada es conducida al reactor mediante conductos aislados.
-4. **Neutralización:** Aplicación de tratamientos químicos, térmicos y arcanos según la naturaleza de la corrupción.
-5. **Verificación:** Análisis del núcleo y de los residuos mediante encantamientos de detección del Lirio de Plata.
-6. **Retorno:** Reintroducción en el núcleo de la corrupción que no ha podido neutralizarse.
-7. **Retirada:** Cierre de los mecanismos de seguridad y recuperación del Sol o del núcleo.
+3. **Inversión del campo arcano:** El Inversor Arcano modifica las propiedades del campo generado por los anillos, haciendo que el núcleo expulse la corrupción en lugar de atraerla.
+
+4. **Conducción:** La llama de la Vigilia repele la corrupción liberada, redirigiéndola hacia el sifón que la conduce al reactor alquímico.
+
+5. **Neutralización alquímica:** La corrupción extraída se somete a un tratamiento alquímico destinado a neutralizar sus propiedades nocivas. Este procedimiento genera residuos y puede no conseguir neutralizar toda la corrupción.
+
+6. **Separación y recogida de residuos:** Los residuos generados se clasifican según su actividad residual y se conducen al depósito correspondiente, separando los inocuos de los activos.
+
+7. **Verificación:** Se comprueba el grado de velamiento final del núcleo. Una vez estabilizado, se detienen los anillos y se procede a la extracción segura del artefacto. En los núcleos estáticos se cierra previamente el Lirio de Contención.
+
+La corrupción que no haya podido neutralizarse se devuelve al núcleo, restableciendo el campo de atracción y reduciendo temporalmente la intensidad de la llama de la Vigilia para evitar interferencias durante su reabsorción.
 
 ## **Resultados del Desvelamiento**
 
-El resultado viene determinado exclusivamente por el estado final del núcleo.
+El resultado del procedimiento viene determinado por el estado final del núcleo y su capacidad de absorción recuperada.
 
-|Resultado|Estado del núcleo|Consecuencia|
+|Resultado|Estado del núcleo|Consecuencias|
 |---|---|---|
-|**Completo**|Totalmente desvelado.|Recupera toda su capacidad.|
-|**Parcial**|Parcialmente velado.|Recupera parte de su capacidad.|
-|**Fallido**|Conserva su grado de velamiento inicial.|No recupera capacidad.|
+|**Completo**|Esfera completamente dorada, sin velamiento.|Recuperación total de su capacidad de absorción.|
+|**Parcial**|Esfera parcialmente eclipsada.|Recuperación de una parte de su capacidad de absorción.|
+|**Fallido**|Conserva su grado de velamiento inicial.|No recupera capacidad de absorción.|
 
-Los Soles y núcleos saturados que no puedan desvelarse se trasladan a cámaras de contención.
+## **Residuos alquímicos**
 
-## **Residuos del Desvelamiento**
+Todo proceso de Desvelamiento genera residuos, independientemente de su resultado.
 
-Todos los procedimientos generan residuos, independientemente del resultado obtenido.
-
-|Residuo|Aspecto|Propiedades|
+|Tipo|Apariencia|Propiedades y tratamiento|
 |---|---|---|
-|**Inocuo**|Ceniza negruzca.|Inerte e inofensivo.|
-|**Activo**|Sustancia oscura con reflejos violáceos.|Conserva propiedades de la maldición. Potencialmente peligroso.|
+|**Inocuo**|Ceniza negruzca.|Carece de propiedades nocivas y puede desecharse de forma segura.|
+|**Activo**|Materia oscura con emanaciones negras y violáceas.|Conserva propiedades nocivas de la maldición. Requiere aislamiento y manipulación controlada. Se conserva para la investigación de la Orden del Sol Velado.|
 
-Los residuos activos se almacenan en recipientes de aislamiento especializados y se destinan a la investigación y experimentación de la Orden del Sol Velado.
+**El tipo de residuo generado no determina el resultado del Desvelamiento.** Cualquiera de los tres resultados puede generar residuos inocuos, activos o ambos.
 
-No deben confundirse con la corrupción no neutralizada, que se devuelve al núcleo mediante el circuito de retorno.
+## **Seguridad y limitaciones**
 
-## **Limitaciones**
+- La inversión del campo arcano requiere la infraestructura específica de las cámaras, por lo que no puede activarse accidentalmente durante el uso habitual de un Sol Velado.
+- La llama de la Vigilia actúa exclusivamente como elemento de repulsión y conducción, no de neutralización.
+- No toda la corrupción puede neutralizarse mediante los procedimientos alquímicos conocidos.
+- Los núcleos estáticos se introducen y extraen encapsulados en su Lirio de Contención.
+- Los residuos activos deben permanecer aislados hasta su utilización en condiciones controladas.
 
-No existe un procedimiento universal de Desvelamiento. Las distintas manifestaciones de la maldición reaccionan de manera diferente a los tratamientos alquímicos, y algunas son resistentes a todos los métodos conocidos.
+## **Importancia en Svitanie**
 
-El perfeccionamiento de estos tratamientos y el estudio de los residuos activos constituyen dos de las principales líneas de investigación de la **Orden del Sol Velado**.
+Las Cámaras de Desvelamiento constituyen una pieza fundamental de la infraestructura tecnomágica de Svitanie, al permitir la reutilización de los Soles Velados sin acumular indefinidamente la corrupción extraída.
 
+La distribución de cámaras menores por los Faros permite a los Noctívagos del Lirio de Plata mantener operativos sus artefactos sin depender constantemente de las instalaciones de la Orden del Sol Velado.
+
+Por su parte, las cámaras mayores constituyen una infraestructura esencial para el mantenimiento de las máquinas de hemodiálisis y la investigación alquímica de la maldición, contribuyendo al desarrollo de nuevos métodos de neutralización.
 # Laboratorio de la Orden del Sol Velado
 
-![[Pasted image 20261126232452.png]]
+![[Pasted image 20261128145753.png]]
 
 # Máquina de Hemodiálisis
 
@@ -179,21 +187,13 @@ La máquina consiste en una estructura cerrada de estética médica victoriana, 
 ## **Procedimiento de hemodiálisis**
 
 1. **Conexión:** Se establecen dos vías sanguíneas con el paciente, una de extracción y otra de retorno, formando un circuito cerrado.
-    
 2. **Detección:** La sangre atraviesa el centro del Lirio de Plata de entrada, que detecta la presencia de corrupción.
-    
 3. **Separación:** Las células sanguíneas sanas se conducen directamente hacia el circuito de salida, mientras que las corruptas se desvían hacia la cámara central de purificación.
-    
 4. **Purificación:** El Sol Velado estático genera un campo de atracción arcana que extrae la corrupción de las células afectadas. La corrupción es absorbida por el núcleo en forma de partículas negras y violáceas, mientras que las gotas de sangre purificada caen por gravedad al depósito inferior.
-    
 5. **Reunificación:** La sangre purificada se reincorpora al circuito de sangre sana.
-    
 6. **Extracción auxiliar (opcional):** Una pequeña válvula permite llenar el depósito de una Aguja de Plata con sangre purificada del paciente.
-    
 7. **Verificación:** La sangre atraviesa el centro del Lirio de Plata de salida. Si todavía presenta corrupción, se redirige hacia la cámara de purificación.
-    
 8. **Retorno:** La sangre limpia se devuelve al torrente sanguíneo del paciente.
-    
 
 ## **Preparación de la Aguja de Plata**
 
@@ -210,12 +210,8 @@ El núcleo saturado se encapsula mediante su Lirio de Contención y se sustituye
 ## **Limitaciones**
 
 - Elimina la corrupción circulante, pero no la arraigada permanentemente en los tejidos.
-    
 - No revierte las cicatrices ni las secuelas irreversibles de la maldición.
-    
 - Requiere tratamientos periódicos en personas sometidas a una exposición continuada.
-    
 - Su funcionamiento está condicionado por la capacidad de almacenamiento del Sol Velado.
-    
 
 El desarrollo de estas máquinas ha permitido prolongar considerablemente la esperanza de vida de los Noctívagos, retrasando su deterioro físico y reduciendo el riesgo de alcanzar niveles irreversibles de corrupción. Constituyen uno de los mayores avances médicos de la **tecnomagia moderna de Svitanie**.

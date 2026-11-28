@@ -18,7 +18,7 @@ tags:
   - "#Grupo"
 ---
 
-![[Ordenes_del_Gremio.png]]
+![[Pasted image 20261128173707.png]]
 
 ```dataview 
 table Especialidad, Reliquia, Apellido, Ubicación
