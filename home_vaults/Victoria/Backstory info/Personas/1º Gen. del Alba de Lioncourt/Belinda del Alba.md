@@ -15,7 +15,11 @@ tags:
 aliases:
   - No. 15
 ---
+![[15_Belinda_0.1.png]]
+
 
 ![[15_Belinda_1.1.png]]
 
 ![[15_Belinda_2.1.png]]
+
+![[Pasted image 20261129190717.png]]

@@ -13,3 +13,5 @@ Profesión, rango, acontecimientos importantes, cambios físicos, heridas o corr
 ## Detalles que quieras conservar o cambiar
 
 Peinado, color de pelo, expresión, vestimenta, accesorios, rasgos distintivos, etc.
+
+![[Pasted image 20261129190920.png]]
