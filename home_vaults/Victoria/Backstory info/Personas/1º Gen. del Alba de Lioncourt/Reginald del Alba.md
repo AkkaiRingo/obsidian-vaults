@@ -23,4 +23,4 @@ Su madre murió en el parto. Su padre era [[Gremio del Noctívago|noctívago]]. 
 
 ![[11_Reginald_2.1.png]]
 
-![[Pasted image 20261128191718.png]]
+![[13_Reginald_4.1.png]]

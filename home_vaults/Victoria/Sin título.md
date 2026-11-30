@@ -1,3 +1,4 @@
+Vale, los dos siguientes personajes van a ser un poco diferentes, porque eran noctívagos, pero ya ninguno de los dos ejerce de ello, por diversas razones. Vamos con el primero.
 ## Nombre
 
 Nombre del personaje.
