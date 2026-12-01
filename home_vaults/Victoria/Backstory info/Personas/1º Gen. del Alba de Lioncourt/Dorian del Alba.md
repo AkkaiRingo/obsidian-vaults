@@ -16,5 +16,10 @@ aliases:
   - No. 03
 ---
 
+![[03_Dorian_0.1.png]]
+
 ![[03_Dorian_1.1.jpg]]
 
+![[Pasted image 20261201233304.png]]
+
+![[Pasted image 20261201233257.png]]

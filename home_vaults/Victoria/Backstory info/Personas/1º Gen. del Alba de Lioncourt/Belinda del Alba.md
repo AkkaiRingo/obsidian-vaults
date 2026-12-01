@@ -15,6 +15,8 @@ tags:
 aliases:
   - No. 15
 ---
+Continúa ejerciendo como cazadora noctívaga, repartiendo su tiempo aproximadamente a partes iguales entre las misiones y las labores del Faro. Está especializada en el sigilo y en la magia, siendo capaz de controlar determinados aspectos de la corrupción, cuyo uso ha dejado marcas en sus manos. Su arma característica es la hoz. Conserva sus distintivos rasgos tiefling y la cinta roja que lleva atada a la cola.
+
 ![[15_Belinda_0.1.png]]
 
 

@@ -1,4 +1,3 @@
-Vale, los dos siguientes personajes van a ser un poco diferentes, porque eran noctívagos, pero ya ninguno de los dos ejerce de ello, por diversas razones. Vamos con el primero.
 ## Nombre
 
 Nombre del personaje.
@@ -15,4 +14,3 @@ Profesión, rango, acontecimientos importantes, cambios físicos, heridas o corr
 
 Peinado, color de pelo, expresión, vestimenta, accesorios, rasgos distintivos, etc.
 
-![[Pasted image 20261129190920.png]]

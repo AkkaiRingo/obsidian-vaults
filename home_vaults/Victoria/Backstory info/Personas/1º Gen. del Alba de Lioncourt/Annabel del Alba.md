@@ -15,6 +15,7 @@ tags:
 aliases:
   - No. 20
 ---
+Compañera noctívaga de Belinda, con quien comparte tanto las misiones de caza como las labores del Faro. Especializada en el combate ágil y sigiloso, compensa su falta de habilidades mágicas con una gran capacidad de rastreo y un profundo conocimiento de las criaturas que cazan. Utiliza espadas cortas o dagas y lleva consigo una pequeña libreta. Presenta marcas de corrupción en el cuello y conserva su característico cabello trenzado, sus piercings y su maquillaje oscuro.
 
 ![[20_Annabel_0.1.png]]
 

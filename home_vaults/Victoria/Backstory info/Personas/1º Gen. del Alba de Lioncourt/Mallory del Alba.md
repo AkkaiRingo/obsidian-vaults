@@ -16,5 +16,10 @@ aliases:
   - No. 04
 ---
 
+![[04_Mallory_0.1.png]]
+
 ![[04_Mallory_1.1.jpg]]
 
+![[Pasted image 20261201234058.png]]
+
+![[Pasted image 20261201234220.png]]
