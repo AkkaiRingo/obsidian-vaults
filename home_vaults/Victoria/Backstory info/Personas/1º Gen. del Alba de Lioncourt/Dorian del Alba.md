@@ -22,4 +22,4 @@ aliases:
 
 ![[Pasted image 20261201233304.png]]
 
-![[Pasted image 20261201233257.png]]
+![[Pasted image 20261201234934.png]]
