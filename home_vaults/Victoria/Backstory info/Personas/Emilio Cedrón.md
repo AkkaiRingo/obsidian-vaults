@@ -2,7 +2,7 @@
 Género: Hombre
 Raza: Humano
 Profesión: Obispo
-Ámbito: Defensa
+Ministerio: "[[Defensa]]"
 Lugar:
   - "[[Edén]]"
   - "[[Sinar]]"
@@ -17,7 +17,7 @@ tags:
 aliases:
 imagen: "[[Emilio Cedrón.png]]"
 ---
-Obispo de Defensa, miembro de [[La Cúpula]]. 
+Obispo de [[Defensa]], miembro de [[La Cúpula]]. 
 (Naranja)
 
 Es el obispo a cargo de coordinar a las [[Damas de la Llama Sempiterna]] y de descubrir a nuevos [[Cirio|Cirios]]. Fue quien dictaminó que la magia de [[Victoria del Alba|Victoria]] no era lo suficientemente pura como para merecer la atención de [[Amaunator]]. 

@@ -2,7 +2,7 @@
 Género: Mujer
 Raza: Humano
 Profesión: Obispo
-Ámbito: Economía
+Ministerio: "[[Economía]]"
 Lugar:
   - "[[Edén]]"
   - "[[Zóar]]"
@@ -18,7 +18,7 @@ tags:
 aliases:
 imagen: "[[Cordelia Renaud de la Vigilia.png]]"
 ---
-Obispo de Economía, Comercio y Empresa, miembro de [[La Cúpula]].
+Obispo de [[Economía]], miembro de [[La Cúpula]].
 (Verde)
 Criada en el [[Faros de la Luminaria|Faro]] de la [[Orden de la Lámpara de la Última Vigilia]]. 
 

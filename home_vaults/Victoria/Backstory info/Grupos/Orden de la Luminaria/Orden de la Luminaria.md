@@ -19,10 +19,11 @@ Su objetivo principal es quitar la [[Maldición del Eclipse]] que asola [[Svitan
 
 ## Grupos miembros
 ```dataview 
-table Líder, Ubicación
+table Agrupación, Líder, Ubicación
 from #Grupo 
 where startswith(file.folder, this.file.folder) and !regexmatch(file.name, this.file.name) and !contains(Afiliación, [[Gremio del Noctívago]])
 sort Ubicación ASC
+sort Agrupación ASC
 ```
 
 ## Conceptos

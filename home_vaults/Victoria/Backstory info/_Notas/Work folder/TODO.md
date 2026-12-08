@@ -1,5 +1,7 @@
 #TODO
 
+La Llama Sempiterna intenta acallar la oscuridad con una luz brillante y aplastante; los noctívagos vagan en la oscuridad para encontrar su núcleo y erradicarla de raíz.
+
 - [x] Buscar plugin para hacer timelines
 - [ ] Vampiros piratas (disidentes, [[Arterial]])
 - [ ] Vampiros renegados (Hematófagos que han sido expulsados de su clan, o lo han perdido)

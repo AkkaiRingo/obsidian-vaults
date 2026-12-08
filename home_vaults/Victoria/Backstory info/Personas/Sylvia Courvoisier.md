@@ -2,7 +2,7 @@
 Género: Mujer
 Raza: Humano
 Profesión: Obispo
-Ámbito: Agricultura y Alimentación
+Ministerio: "[[Agricultura y Alimentación]]"
 Lugar: "[[Edén]]"
 F. Paternales:
 F. Fraternales:
@@ -15,7 +15,7 @@ tags:
 aliases:
 imagen: "[[Sylvia Courvoisier.png]]"
 ---
-Obispo de Agricultura y Alimentación, miembro de [[La Cúpula]].
+Obispo de [[Agricultura y Alimentación]], miembro de [[La Cúpula]].
 (Amarillo)
 
 ![[Sylvia Courvoisier.png]]

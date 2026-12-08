@@ -2,7 +2,7 @@
 Género: Mujer
 Raza: Humano
 Profesión: Obispo
-Ámbito: Sanidad
+Ministerio: "[[Sanidad]]"
 Lugar:
   - "[[Edén]]"
   - "[[Naín]]"
@@ -17,7 +17,7 @@ tags:
 aliases:
 imagen: "[[Beatrice St.Claire.png]]"
 ---
-Obispo de Sanidad, miembro de [[La Cúpula]].
+Obispo de [[Sanidad]], miembro de [[La Cúpula]].
 (Morado)
 
 ![[Beatrice St.Claire.png]]

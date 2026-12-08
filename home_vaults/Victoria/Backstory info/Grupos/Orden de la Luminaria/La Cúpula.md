@@ -23,7 +23,7 @@ Líderes de la [[Orden de la Luminaria]], compuesto por obispos que lideran dife
 [[_Jerarquía_Lumbre.excalidraw]]
 
 ```dataview 
-table Ámbito, embed(imagen) AS Imágen
+table Ministerio, embed(imagen) AS Imágen
 from #Persona 
 where Profesión = "Obispo"
 sort Ámbito ASC

@@ -2,7 +2,7 @@
 Género: Hombre
 Raza: Elfo
 Profesión: Obispo
-Ámbito: Educación
+Ministerio: "[[Educación]]"
 Lugar:
   - "[[Edén]]"
   - "[[Ofir]]"
@@ -18,7 +18,7 @@ aliases:
   - Ismael
 imagen: "[[Ismael Orellana.png]]"
 ---
-Obispo de Educación, miembro de [[La Cúpula]]. 
+Obispo de [[Educación]], miembro de [[La Cúpula]]. 
 (Azul)
 
 Fundó el [[Gremio del Noctívago]] y se le considera el primer [[Gremio del Noctívago|noctívago]]. 

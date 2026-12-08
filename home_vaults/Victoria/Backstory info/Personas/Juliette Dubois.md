@@ -2,7 +2,7 @@
 Género: Mujer
 Raza: Humano
 Profesión: Obispo
-Ámbito: Justicia
+Ministerio: "[[Justicia]]"
 Lugar: "[[Edén]]"
 F. Paternales:
 F. Fraternales:
@@ -15,7 +15,7 @@ tags:
 aliases:
 imagen: "[[Juliette Dubois.png]]"
 ---
-Obispo de Justicia, miembro de [[La Cúpula]]. 
+Obispo de [[Justicia]], miembro de [[La Cúpula]]. 
 (Blanco y Negro)
 
 ![[Juliette Dubois.png]]

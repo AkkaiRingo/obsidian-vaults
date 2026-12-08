@@ -2,7 +2,7 @@
 Género: Mujer
 Raza: Humano
 Profesión: Obispo
-Ámbito: Cultura
+Ministerio: "[[Cultura]]"
 Lugar:
   - "[[Edén]]"
   - "[[Ofir]]"
@@ -18,7 +18,7 @@ tags:
 aliases:
 imagen: "[[Alma Laguna del Velado.png]]"
 ---
-Obispo de Cultura, miembro de [[La Cúpula]]. 
+Obispo de [[Cultura]], miembro de [[La Cúpula]]. 
 (Rojo)
 Criada en el [[Faros de la Luminaria|Faro]] de la [[Orden del Sol Velado]]. 
 

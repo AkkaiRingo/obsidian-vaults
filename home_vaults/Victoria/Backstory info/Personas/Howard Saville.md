@@ -2,7 +2,7 @@
 Género: Hombre
 Raza: Humano
 Profesión: Obispo
-Ámbito: Política Territorial
+Ministerio: "[[Política Territorial]]"
 Lugar: "[[Edén]]"
 F. Paternales:
 F. Fraternales:
@@ -15,7 +15,7 @@ tags:
 aliases:
 imagen: "[[Howard Saville.png]]"
 ---
-Obispo de Política Territorial, miembro de [[La Cúpula]].
+Obispo de [[Política Territorial]], miembro de [[La Cúpula]].
 (Rosa)
 
 ![[Howard Saville.png]]
