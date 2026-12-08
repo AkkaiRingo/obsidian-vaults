@@ -13,6 +13,8 @@ aliases:
 tags:
   - "#Grupo"
 ---
+![[Emblema Lazarillos.png]]
+
 Personas criadas en un [[Faros de la Luminaria]] que se unen al clero para ayudar en las labores del día a día de cada pueblo y ciudad. 
 
 Pueden llegar a ser:

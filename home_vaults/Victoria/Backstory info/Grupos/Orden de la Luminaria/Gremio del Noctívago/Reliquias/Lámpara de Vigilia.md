@@ -1,6 +1,6 @@
 _Artefacto protector del Gremio de Cazadores Noctívagos de Svitanie._
 
-![[Pasted image 20261122160942.png]]
+![[Lámpara de Vigilia.png]]
 
 ## Descripción
 

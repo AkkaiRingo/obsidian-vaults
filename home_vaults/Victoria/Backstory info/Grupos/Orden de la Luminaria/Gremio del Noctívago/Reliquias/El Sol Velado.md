@@ -30,7 +30,7 @@ _Artefacto de extracción y contención de corrupción — Orden del Sol Velado_
 - **Defecto:** Carece de mecanismos de seguridad. Al saturarse, transmite la corrupción a su portador.
 - **Estado actual:** En posesión de Aurora. Vairae utilizó la reliquia durante su ritual de ascensión vampírica, vinculándola permanentemente a ella. El artefacto se ha corroído, ha perdido su sección inferior y ha desarrollado múltiples ojos, formando una corona de naturaleza parcialmente orgánica.
 
-![[Pasted image 20261126193127.png]]
+![[Sol Velado original y corrupto.png]]
 
 ## **Segunda generación — Sol Velado portátil**
 
@@ -55,7 +55,7 @@ _Artefacto de extracción y contención de corrupción — Orden del Sol Velado_
 - **Seguridad adicional:** Bloqueo mecánico de emergencia y encantamientos de aislamiento.
 - **Uso:** Máquinas de hemodiálisis, instalaciones científicas e investigaciones sobre la maldición.
 
-![[Pasted image 20261128135242.png]]
+![[Sol Velado estático.png]]
 
 # **Legado**
 
@@ -63,7 +63,7 @@ La colaboración entre Ismael y Penélope permitió incorporar los encantamiento
 
 # **Cámaras de Desvelamiento**
 
-![[Pasted image 20261128144007.png]]
+![[Cámaras de Desvelamiento.png]]
 
 _Instalaciones de purificación alquímica — Orden del Sol Velado_
 
@@ -154,11 +154,11 @@ La distribución de cámaras menores por los Faros permite a los Noctívagos del
 Por su parte, las cámaras mayores constituyen una infraestructura esencial para el mantenimiento de las máquinas de hemodiálisis y la investigación alquímica de la maldición, contribuyendo al desarrollo de nuevos métodos de neutralización.
 # Laboratorio de la Orden del Sol Velado
 
-![[Pasted image 20261128145753.png]]
+![[Orden del Sol Velado Laboratorio.png]]
 
 # Máquina de Hemodiálisis
 
-![[Pasted image 20261126235745.png]]
+![[Máquina de Hemodiálisis.png]]
 
 _Instalación médica tecnomágica — Orden del Sol Velado y Orden del Lirio de Plata_
 

@@ -16,12 +16,13 @@ tags:
   - Persona
 aliases:
   - No. 10
+  - Thaddeus
 imagen: "[[10_Thaddeus_4.1.png]]"
 ---
-Fue abandonado en el [[Faro del Lucero del Alba|Faro]] de [[Sinar]]. Desde pequeño mostró una conexión innata con la luz [[Sempiterna]] de [[Amaunator]], pudiendo crear pequeños milagros de luz. Sus habilidades eran tan evidentes que realizó la prueba de [[Ignición]] de forma extraordinaria aún siendo pequeño, y la superó. 
-Es todo lo que [[Victoria del Alba|Victoria]] pudo haber sido y no fue. 
+Fue abandonado en el [[Faro del Lucero del Alba|Faro]] de [[Sinar]]. Desde pequeño mostró una conexión innata con la luz [[Sempiterna]] de [[Amaunator]], pudiendo crear pequeños milagros de luz. Sus habilidades eran tan evidentes que realizó la prueba de [[Ignición]] de forma extraordinaria aún siendo pequeño, y la superó. Sus excepcionales aptitudes para la magia [[Sempiterna]] le permitieron ascender rápidamente entre los [[Damas de la Llama Sempiterna|Caballeros de la Llama Sempiterna]]. Durante décadas ha ejercido como guerrero divino de [[Amaunator]] en [[Svitanie]], alcanzando una posición de alto rango. En los últimos años ha ido reduciendo su participación directa en combate para asumir funciones de general y estratega, encaminándose hacia una futura posición como Diocesano bajo la tutela del Obispo de Defensa, [[Emilio Cedrón]]. 
 
-Sus excepcionales aptitudes para la magia divina le permitieron ascender rápidamente entre los Caballeros de la Llama Sempiterna. Durante décadas ha ejercido como guerrero divino de Amaunator en Svitanie, alcanzando una posición de alto rango. En los últimos años ha ido reduciendo su participación directa en combate para asumir funciones de general y estratega, encaminándose hacia una futura posición como Diocesano bajo la tutela del Obispo de Defensa. A sus 55 años conserva su característico cabello rubio platino y la delicadeza de sus rasgos faciales.
+>[!note] Victoria
+>Es todo lo que [[Victoria del Alba|Victoria]] pudo haber sido y no fue. 
 
 ![[10_Thaddeus_0.1.png]]
 

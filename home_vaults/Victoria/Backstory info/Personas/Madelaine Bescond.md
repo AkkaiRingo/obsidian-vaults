@@ -1,7 +1,9 @@
 ---
 Género: Mujer
 Raza: Humano
-Profesión: Noble
+Profesión:
+  - Noble
+  - Regente
 Lugar: "[[Lioncourt]]"
 F. Paternales:
   - "[[Louis Bescond]]"

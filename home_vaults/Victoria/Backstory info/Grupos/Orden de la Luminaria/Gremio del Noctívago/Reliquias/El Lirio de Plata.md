@@ -1,3 +1,7 @@
+---
+aliases:
+  - lirios de plata
+---
 Una flor metálica forjada completamente en plata bendita.
 Sus pétalos detectan el nivel de corrupción de las maldiciones.
 Durante un ritual se apoyaba sobre el pecho del maldito para determinar si aún podía salvarse.
@@ -30,7 +34,7 @@ _Artefacto de detección de corrupción — Orden del Lirio de Plata_
 - **Funcionamiento:** Las flores se marchitaban al detectar corrupción cercana.
 - **Limitaciones:** Detección imprecisa y marchitamiento irreversible. Debía sustituirse tras su activación.
 
-![[Pasted image 20261123235351.png]]
+![[Lirio de Plata original.png]]
 
 ### **Segunda generación — Lirio moderno**
 
@@ -41,7 +45,7 @@ _Artefacto de detección de corrupción — Orden del Lirio de Plata_
 - **Medición:** Cada pétalo marchito representa un nivel de corrupción, de 0/6 (sin corrupción) a 6/6 (irreversible). Hasta 5/6, la recuperación todavía es viable.
 - **Reutilización:** Finalizado el diagnóstico, recupera su aspecto original.
 
-![[Pasted image 20261124001415.png]]
+![[Lirio de Plata.png]]
 
 ### **Aplicaciones y legado**
 

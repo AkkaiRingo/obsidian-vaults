@@ -18,6 +18,6 @@ tags:
 ---
 - travesías por el [[Arterial]] para la re-ignición de los [[Faros de la Luminaria]] 
 	- anual?
-- fabricación de [[Lámparas de Vigilia]]
+- fabricación de [[Lámpara de Vigilia]]
 
 Mantiene las llamas sagradas y garantiza la protección frente a la maldición exterior. Sus miembros deben desplazarse periódicamente para atender los Faros.

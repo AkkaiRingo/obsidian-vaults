@@ -4,7 +4,6 @@
     "cssclasses": "multitext",
     "tags": "tags",
     "Género": "text",
-    "Profesión": "text",
     "Lugar": "multitext",
     "Día": "multitext",
     "Reinos": "multitext",
@@ -43,6 +42,7 @@
     "Tipos": "multitext",
     "Sub-Tipos": "multitext",
     "Desc": "text",
-    "imagen": "text"
+    "imagen": "text",
+    "Profesión": "multitext"
   }
 }

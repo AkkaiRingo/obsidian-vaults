@@ -4,6 +4,10 @@
 - [ ] Vampiros piratas (disidentes, [[Arterial]])
 - [ ] Vampiros renegados (Hematófagos que han sido expulsados de su clan, o lo han perdido)
 - [ ] Vampiros que han cambiado de clan
+- [ ] Ordenar en bubbles la info de la [[1º Gen. del Alba de Lioncourt]]
+- [ ] Gremios/Oficios --> asociados a obispos o a ministerios?
+- [ ] organizar reliquias y artefactos mágicos
+	- [ ] diferenciar versiones modernas de las originales?
 #### Imágenes
 - [x] [[Astoria Vas Astar|Astoria]]
 - [x] [[Nathaniel del Alba]]

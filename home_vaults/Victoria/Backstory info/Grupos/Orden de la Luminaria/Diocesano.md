@@ -6,6 +6,7 @@ Afiliación:
 Ubicación: "[[Edén]]"
 Miembros:
 aliases:
+  - Diocesanos
 tags:
   - "#Grupo"
 ---

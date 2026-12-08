@@ -18,7 +18,7 @@ tags:
   - "#Grupo"
 ---
 
-![[Pasted image 20261128173707.png]]
+![[Ordenes del gremio de noctívagos.png]]
 
 ```dataview 
 table Especialidad, Reliquia, Apellido, Ubicación
