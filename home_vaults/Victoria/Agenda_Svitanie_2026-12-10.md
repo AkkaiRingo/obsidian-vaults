@@ -4,9 +4,10 @@ tags:
   - Worldbuilding
   - Agenda
 ---
+
 # Agenda de trabajo de Svitanie
 
-Actualizada: 9 de diciembre de 2026.
+Actualizada: 10 de diciembre de 2026.
 
 ## Leyenda
 
@@ -42,7 +43,7 @@ Criterio: las propuestas no cuestionadas en la respuesta siguiente se consideran
 
 | ID | Tema | Estado | Observaciones |
 |---|---|---|---|
-| B01 | Funciones e instalaciones de los Faros | ✅ | Sedes, orfanatos, colegios y academias. |
+| B01 | Funciones e instalaciones de los Faros | ✅ | Sedes, orfanatos, colegios y academias. La llama repele maldición ambiental, no corrupción adquirida ni todos los Noditas; vampiros pueden habitar ciudades. Posible repulsión de Engendros pendiente. |
 | B02 | Guardián del Faro | ✅ | Líder de la orden. |
 | B03 | Prefecto del Faro | ✅ | Administración y logística. |
 | B04 | Financiación de los Faros | ✅ | Ministerio de Educación y familia regente. |
@@ -117,17 +118,17 @@ Criterio: las propuestas no cuestionadas en la respuesta siguiente se consideran
 
 ## F. Bloques de trabajo futuros
 
-| ID  | Tema                                                                  | Estado | Observaciones                                                                                                                     |
-| --- | --------------------------------------------------------------------- | ------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| F01 | Producción agrícola, ganadera y alimentación sin luz solar            | 🟡     | Cultivos iluminados y hongos en superficie o subsuelo; adaptación natural, costes y producción pendientes.                        |
-| F02 | Diseño arquitectónico y mecánico de El Cronarca                       | ⬜      | Ilustración futura.                                                                                                               |
-| F03 | Posible construcción de Faros adicionales tras la catástrofe de Sinar | 📖     | Iniciativa todavía no aprobada dentro de la historia.                                                                             |
-| F04 | Protocolos funerarios y recuperación de fallecidos                    | 🟡     | Prevención de Hambrientos e Inmateriales; muertes fuera de zonas protegidas.                                                      |
-| F05 | Doctrina y regulación de la magia                                     | 🟡     | Doctrina y regulación confirmadas; quedan fabricación de artefactos y mecánica de corrupción.                                     |
-| F06 | Equipamiento funerario de emergencia                                  | 🟡     | Medidas de emergencia confirmadas; diseño vinculado a identidad de Lucero y Sudario; Gentle Repose como referencia.               |
-| F07 | Iluminación agrícola e invernaderos                                   | 🟡     | Luminarias del Sol Velado: luz vivificante no solar ni purificadora, sin ascuas sagradas. Pendientes fabricación y mantenimiento. |
-| F08 | Ganadería y dieta                                                     | 🟡     | Fauna adaptada, ganadería y dieta; sin importaciones habituales; fruta de lujo cultivada en Edén.                                 |
-| F09 | Adaptación de fauna y flora a la oscuridad                            | 🟡     | Adaptación natural distinta de corrupción; especies concretas pendientes.                                                         |
+| ID | Tema | Estado | Observaciones |
+|---|---|---|---|
+| F01 | Producción agrícola, ganadera y alimentación sin luz solar | 🟡 | Cultivos iluminados y hongos en superficie o subsuelo; adaptación natural, costes y producción pendientes. |
+| F02 | Diseño arquitectónico y mecánico de El Cronarca | ⬜ | Ilustración futura. |
+| F03 | Posible construcción de Faros adicionales tras la catástrofe de Sinar | 📖 | Iniciativa todavía no aprobada dentro de la historia. |
+| F04 | Protocolos funerarios y recuperación de fallecidos | 🟡 | Prevención de Hambrientos e Inmateriales; muertes fuera de zonas protegidas. |
+| F05 | Doctrina y regulación de la magia | 🟡 | Doctrina y regulación confirmadas; queda mecánica de corrupción. |
+| F06 | Equipamiento funerario de emergencia | 🟡 | Clavo pequeño con efecto inspirado en Gentle Repose para impedir reanimación; nombre Clavo de Quietud o Contención (propuesta: Quietud). Pendiente equivalente espiritual del Sudario. |
+| F07 | Iluminación agrícola e invernaderos | 🟡 | Luminarias del Sol Velado: luz vivificante no solar ni purificadora, sin ascuas sagradas. Pendientes fabricación y mantenimiento. |
+| F08 | Ganadería y dieta | 🟡 | Fauna adaptada, ganadería y dieta; sin importaciones habituales; fruta de lujo cultivada en Edén. |
+| F09 | Adaptación de fauna y flora a la oscuridad | 🟡 | Bestias: criaturas preexistentes que sobrevivieron mutando por la maldición; no creadas por ella ni no-muertas. Flora y otras especies pendientes. |
 
 ## F05. Magia en Svitanie
 
@@ -140,8 +141,69 @@ Criterio: las propuestas no cuestionadas en la respuesta siguiente se consideran
 | F05.5 | Extranjeros | ✅ | Permiso excepcional o supervisión de Luminaria. |
 | F05.6 | Magia y corrupción | 🟡 | Modelo B+C confirmado: exposición ambiental y métodos de noctívagos (rituales con partes de Noditas, magia de sangre y prácticas malditas). Consultar con DJ si la magia arcana ordinaria también se altera y cómo aplicar corrupción mecánicamente. |
 | F05.7 | Supresión solar | ✅ | Daylight, Sunbeam y Sunburst fallan consumiendo recursos; luz no solar, daño radiante y Turn Undead funcionan. |
-| F05.8 | Artefactos mágicos | 🟡 | Sin artefactos solares portátiles; fabricación y disponibilidad general pendientes. |
+| F05.8 | Artefactos mágicos | ✅ | Sol Velado pionero en tecnomagia y captura/neutralización de maldición; otras órdenes fabrican sus propios artefactos; clérigos consagran y artesanos elaboran componentes. Sin artefactos solares portátiles. |
 | F05.9 | Fuentes de luz | ✅ | Luz ordinaria, llama de Faro, lámparas de Vigilia, luminarias agrícolas y luz solar suprimida. |
+
+## G. Órdenes de noctívagos y Noditas
+
+| ID | Tema | Estado | Observaciones |
+|---|---|---|---|
+| G01 | Lucero del Alba | 🟡 | Hambrientos; sede Lioncourt tras caída de Sinar. Todos los noctívagos definidos desde Agatha hasta Victoria pertenecen a esta orden. |
+| G02 | Lirio de Plata | 🟡 | Malditos; sanadores; lirio detecta corrupción, no la absorbe. Tratamiento complejo/costoso pendiente. |
+| G03 | Sudario | 🟡 | Inmateriales; protección espiritual de cadáveres y captura de materia incorpórea para Asimilación pendientes. |
+| G04 | Ojo del Crepúsculo | 🟡 | Bestias; exploración, rastreo y ecología. Bestias mutadas a partir de fauna preexistente. |
+| G05 | Sol Velado | 🟡 | Engendros (asignación actual, en revisión); investigación de la maldición, captura y neutralización. |
+| G06 | Lámpara de la Última Vigilia | 🟡 | Consumidos (asignación actual, en revisión); protección ambiental, llamas y rescate. |
+| G07 | Incensario Solar | 🟡 | Cultistas; posible investigación de noctívagos renegados, límites con Caídos y Justicia pendientes. |
+| G08 | Equipamiento y prácticas comunes | 🟡 | Rito de la Ceniza, Clavos, futuro instrumento espiritual; protocolos pendientes. |
+| G09 | Asimilación | 🟡 | Disciplina originaria del Lucero y difundida a las órdenes; preparación ritual previa y consunción en momentos críticos; efectos breves físicos/sensoriales y cambios visibles. Variantes de las últimas tres órdenes pendientes. |
+| G10 | Adaptación a D&D 5.5 | ⬜ | Consultar DJ; ejemplos abiertos, sin catálogo cerrado ni reglas impuestas. |
+| G11 | Clasificación de Noditas | 🟡 | Siete categorías recuperadas de Noditas.zip; revisar posible redistribución sin darla por aprobada. |
+| G12 | Distribución de competencias | 🟡 | Evaluar Sol Velado/Última Vigilia, tratamiento por Lirio, Vacíos/Caídos e Incensario; no se ha cambiado ninguna asignación. |
+| G13 | Inhibición en máquinas de desvelado | 🟡 | Posible vínculo entre materia de Engendros, tolerancia a maldición y neutralización de maldición extraída. |
+
+### G01. Lucero del Alba
+
+| ID | Tema | Estado | Observaciones |
+|---|---|---|---|
+| G01.1 | Identidad y especialización | ✅ | Cuerpo, sangre y persistencia antinatural; Hambrientos. |
+| G01.2 | Origen y leyenda | ✅ | Luminaria: árbol sagrado; orden: árbol nacido de sangre del Primer Vampiro. Verdad abierta. Referencia Gulthias sin spoilers del lore oficial. |
+| G01.3 | Reliquia | ✅ | Estrella de púas con daño radiante no solar y asta de madera terminada en estaca; brilla en oscuridad absoluta. |
+| G01.4 | Competencias | ✅ | Caza, anatomía, clanes vampíricos, piratería, prevención de reanimación y Artes de la Sangre. |
+| G01.5 | Artes de la Sangre | ✅ | Asimilación y Hematurgia; esta última manipula sangre propia/ajena, sin reproducir poderes de Asimilación. |
+| G01.6 | Habilidades | ✅ | Ejemplos abiertos: armas de sangre, rastreo, análisis, regeneración inhibida; sin catálogo obligatorio. |
+| G01.7 | Equipamiento | 🟡 | Luceros de combate/asta; instrumental; Clavos de emergencia y estacas mayores de madera vinculada a reliquia para paralizar vampiros. |
+| G01.8 | Asimilación del Lucero | ✅ | Fuerza, velocidad, sentidos; materia tratada ritualmente, no consumo directo de sangre de Vrykolakas/Umbral Lords (familiar vampírico). Agatha como ejemplo. |
+| G01.9 | Corrupción particular | ✅ | Rasgos de Hambrientos; efectos persistentes posibles, mecánica pendiente DJ. |
+| G01.10 | Formación | ⬜ | Especializaciones internas sin clases rígidas. |
+| G01.11 | Rito de la Ceniza | 🟡 | Nombre propuesto Rito de la Ceniza; sangre cenicienta. Preparado de materia de Ghoules activado ritualmente e ingerido; componente exacto pendiente. Impronta de muerte, sabor a ceniza; aturde, debilita e intoxica Hematófagos; menor efecto Liturgos y Alastoras. Temporal, renovado con rigor por Lucero; compartido por todas las órdenes. |
+
+### G09. Variantes de Asimilación
+
+| ID | Orden | Estado | Observaciones |
+|---|---|---|---|
+| G09.1 | Lucero | ✅ | Fuerza, velocidad, sentidos de vampiros. |
+| G09.2 | Lirio | ✅ | Transformación parcial y capacidades de licántropos u otros Malditos. |
+| G09.3 | Sudario | 🟡 | Cualidades incorpóreas; pendiente método de captura de componentes. |
+| G09.4 | Ojo | ✅ | Adaptaciones variadas según Bestia consumida. |
+| G09.5 | Sol Velado | 🟡 | Posible tolerancia a maldición sin protección; vínculo con inhibición pendiente. |
+| G09.6 | Última Vigilia | 🟡 | Posible aplicación a Consumidos en vez de al propio noctívago; límites con sanadores. |
+| G09.7 | Incensario | 🟡 | Posible abstención por conocer abuso de técnicas; pendiente. |
+
+### G11. Noditas y vampiros
+
+| ID | Tema | Estado | Observaciones |
+|---|---|---|---|
+| G11.1 | Hambrientos | 🟡 | Vampiros y Ghoules; sangre de cadáver tóxica para vampiros; sangre viva vehículo de esencia vital. |
+| G11.2 | Malditos | 🟡 | Licántropos y Marcados; maldición en sangre. |
+| G11.3 | Inmateriales | 🟡 | Espectros y Sombras. |
+| G11.4 | Bestias | 🟡 | Tejedoras y Grifos nocturnos; fauna mutada. |
+| G11.5 | Engendros | 🟡 | Merodeadores y Desolladores; manifestaciones innatas de la maldición. |
+| G11.6 | Consumidos | 🟡 | Vacíos y Caídos; consecuencias de exposición ambiental y prácticas corruptas. Posible separación pendiente. |
+| G11.7 | Cultistas | 🟡 | Mortales que usan técnicas corruptas para extender maldición. |
+| G11.8 | Terminología vampírica | 🟡 | Strigoi correcto (no Nightbringer); Vetustos provisional. |
+| G11.9 | Faros y Noditas | 🟡 | Faros hacen territorio habitable, no seguro; vampiros pueden vivir en ciudades y evitar lirios. Posible repulsión de Engendros pendiente. |
+| G11.10 | Desarrollo de criaturas | ⬜ | Ampliar fichas breves en bloque posterior. |
 
 ## Próximas decisiones prioritarias
 
@@ -154,6 +216,11 @@ Criterio: las propuestas no cuestionadas en la respuesta siguiente se consideran
 - [ ] Desarrollar la alimentación sin sol  (C11, F01, F07, F08).
 - [x] Concretar doctrina, regulación y excepciones de la magia (F05).
 - [ ] Consultar con el director de juego la mecánica de corrupción (F05.6).
-- [ ] Definir fabricación y disponibilidad de artefactos (F05.8).
+- [x] Definir fabricación y disponibilidad de artefactos (F05.8).
 - [ ] Diseñar equipamiento funerario de emergencia (F06).
 
+
+- [ ] Resolver distribución de competencias entre Sol Velado, Última Vigilia, Lirio e Incensario (G12).
+- [ ] Desarrollar órdenes una a una y cerrar Lucero (G01–G07).
+- [ ] Definir variantes pendientes de Asimilación e inhibición (G09, G13).
+- [ ] Ampliar Noditas y sociedades vampíricas más adelante (G11).
