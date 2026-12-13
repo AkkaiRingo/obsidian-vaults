@@ -22,22 +22,22 @@ Criterio: las propuestas no cuestionadas en la respuesta siguiente se consideran
 
 ## A. Gobierno y organización social
 
-| ID | Tema | Estado | Observaciones |
-|---|---|---|---|
-| A01 | La Luminaria y la Cúpula | ✅ | Aurora y ocho obispos. |
-| A02 | Los ocho ministerios y sus competencias | ✅ | |
-| A03 | Diócesis y organización territorial | ✅ | Vinculadas a los territorios protegidos por los Faros. |
-| A04 | Sacerdotes | ✅ | Gobierno de la diócesis. |
-| A05 | Párrocos | ✅ | Poblaciones menores; subordinados al sacerdote. |
-| A06 | Familias nobles y regentes | 🟡 | Concretar acceso, atribuciones y obligaciones de la regencia. |
-| A07 | Diocesanos | ✅ | Cirios; representan a su obispo, normalmente desde Edén. |
-| A08 | Delegados ministeriales | ✅ | Lazarillos; doble dependencia del sacerdote y diocesano. |
-| A09 | Conflictos de jurisdicción | ✅ | Escalado a la Cúpula. |
-| A10 | Lazarillos: condición y obligaciones | ✅ | Servicio público; obligación permanente para huérfanos criados en Faros. Negocios privados sujetos a autorización y compromisos. |
-| A11 | Cirios e itinerarios profesionales | ✅ | Diocesanos, Llama Sempiterna y excepciones. |
-| A12 | Damas y Caballeros de la Llama Sempiterna | ✅ | |
-| A13 | Relación entre la Llama Sempiterna y los noctívagos | ✅ | Métodos y objetivos diferenciados. |
-| A14 | Percepción pública de los noctívagos | ✅ | Gratitud, temor a la corrupción y aprovechamiento político del miedo. |
+| ID  | Tema                                                | Estado | Observaciones                                                                                                                    |
+| --- | --------------------------------------------------- | ------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| A01 | La Luminaria y la Cúpula                            | ✅      | Aurora y ocho obispos.                                                                                                           |
+| A02 | Los ocho ministerios y sus competencias             | ✅      |                                                                                                                                  |
+| A03 | Diócesis y organización territorial                 | ✅      | Vinculadas a los territorios protegidos por los Faros.                                                                           |
+| A04 | Sacerdotes                                          | ✅      | Gobierno de la diócesis.                                                                                                         |
+| A05 | Párrocos                                            | ✅      | Poblaciones menores; subordinados al sacerdote.                                                                                  |
+| A06 | Familias nobles y regentes                          | 🟡     | Concretar acceso, atribuciones y obligaciones de la regencia.                                                                    |
+| A07 | Diocesanos                                          | ✅      | Cirios; representan a su obispo, normalmente desde Edén.                                                                         |
+| A08 | Delegados ministeriales                             | ✅      | Lazarillos; doble dependencia del sacerdote y diocesano.                                                                         |
+| A09 | Conflictos de jurisdicción                          | ✅      | Escalado a la Cúpula.                                                                                                            |
+| A10 | Lazarillos: condición y obligaciones                | ✅      | Servicio público; obligación permanente para huérfanos criados en Faros. Negocios privados sujetos a autorización y compromisos. |
+| A11 | Cirios e itinerarios profesionales                  | ✅      | Diocesanos, Llama Sempiterna y excepciones.                                                                                      |
+| A12 | Damas y Caballeros de la Llama Sempiterna           | ✅      |                                                                                                                                  |
+| A13 | Relación entre la Llama Sempiterna y los noctívagos | ✅      | Métodos y objetivos diferenciados.                                                                                               |
+| A14 | Percepción pública de los noctívagos                | ✅      | Gratitud, temor a la corrupción y aprovechamiento político del miedo.                                                            |
 
 ## B. Faros y noctívagos
 
@@ -59,31 +59,31 @@ Criterio: las propuestas no cuestionadas en la respuesta siguiente se consideran
 
 ## C. Gremios, profesiones y servicios
 
-| ID | Tema | Estado | Observaciones |
-|---|---|---|---|
-| C01 | Clasificación de gremios públicos, mixtos y privados | ✅ | |
-| C02 | Herboristas | ✅ | Agricultura y Alimentación. |
-| C03 | Faroleros y maestros faroleros | ✅ | Política Territorial. |
-| C04 | Archivistas y sus especialidades | ✅ | Cultura. |
-| C05 | Prensa y publicaciones generales | ✅ | Supervisión de Cultura e imprentas locales autorizadas. |
-| C06 | Publicaciones académicas de noctívagos | ✅ | Educación; distribución mediante correo. |
-| C07 | Relojeros y maestros relojeros | ✅ | Gremio público de Política Territorial, independiente del Sol Velado. |
-| C08 | El Cronarca y la red horaria | ✅ | Reloj de Edén como referencia; relojes de cada localidad. |
-| C09 | Custodios sepulcrales | ✅ | Gestión de fallecidos; Lucero: cuerpo; Sudario: espíritu; Lirio: diagnóstico complementario. Protocolos detallados en F04. |
-| C10 | Gremios artesanales y comerciales | ✅ | Regulación de Economía; no implica empleo público. |
-| C11 | Oficios de producción y abastecimiento alimentario | ✅ | Incluye fungicultores; producción y dieta en F01. |
-| C12 | Profesores y cuidadores | ✅ | Educación. |
-| C13 | Médicos, boticarios y enfermeros | ⬜ | Sanidad. |
-| C14 | Cartógrafos | ✅ | Política Territorial; documentación de expediciones. |
-| C15 | Agrimensores | ✅ | Política Territorial. |
-| C16 | Exploración de las Tierras de Nod | ✅ | Exploración reservada a noctívagos y Llama Sempiterna; Ojo del Crepúsculo especializado. |
-| C17 | Constructores | ✅ | Arquitectos, maestros de obras, canteros, albañiles, carpinteros e ingenieros. |
-| C18 | Correos y mensajeros | ✅ | Servicio público de Política Territorial. |
-| C19 | Funcionarios administrativos | ✅ | Administradores, recaudadores, contables, inspectores, secretarios, tasadores y escribanos. |
-| C20 | Oficios judiciales | ⬜ | Justicia. |
-| C21 | Oficios relacionados con las artes y el patrimonio | ⬜ | Cultura. |
-| C22 | Oficios fluviales y navegación | ✅ | Capitanes, pilotos, marineros, barqueros, estibadores y otros. |
-| C23 | Comunicadores arcanos | — | Descartado como oficio independiente; servicio de practicantes autorizados. |
+| ID  | Tema                                                 | Estado | Observaciones                                                                                                              |
+| --- | ---------------------------------------------------- | ------ | -------------------------------------------------------------------------------------------------------------------------- |
+| C01 | Clasificación de gremios públicos, mixtos y privados | ✅      |                                                                                                                            |
+| C02 | Herboristas                                          | ✅      | Agricultura y Alimentación.                                                                                                |
+| C03 | Faroleros y maestros faroleros                       | ✅      | Política Territorial.                                                                                                      |
+| C04 | Archivistas y sus especialidades                     | ✅      | Cultura.                                                                                                                   |
+| C05 | Prensa y publicaciones generales                     | ✅      | Supervisión de Cultura e imprentas locales autorizadas.                                                                    |
+| C06 | Publicaciones académicas de noctívagos               | ✅      | Educación; distribución mediante correo.                                                                                   |
+| C07 | Relojeros y maestros relojeros                       | ✅      | Gremio público de Política Territorial, independiente del Sol Velado.                                                      |
+| C08 | El Cronarca y la red horaria                         | ✅      | Reloj de Edén como referencia; relojes de cada localidad.                                                                  |
+| C09 | Custodios sepulcrales                                | ✅      | Gestión de fallecidos; Lucero: cuerpo; Sudario: espíritu; Lirio: diagnóstico complementario. Protocolos detallados en F04. |
+| C10 | Gremios artesanales y comerciales                    | ✅      | Regulación de Economía; no implica empleo público.                                                                         |
+| C11 | Oficios de producción y abastecimiento alimentario   | ✅      | Incluye fungicultores; producción y dieta en F01.                                                                          |
+| C12 | Profesores y cuidadores                              | ✅      | Educación.                                                                                                                 |
+| C13 | Médicos, boticarios y enfermeros                     | ⬜      | Sanidad.                                                                                                                   |
+| C14 | Cartógrafos                                          | ✅      | Política Territorial; documentación de expediciones.                                                                       |
+| C15 | Agrimensores                                         | ✅      | Política Territorial.                                                                                                      |
+| C16 | Exploración de las Tierras de Nod                    | ✅      | Exploración reservada a noctívagos y Llama Sempiterna; Ojo del Crepúsculo especializado.                                   |
+| C17 | Constructores                                        | ✅      | Arquitectos, maestros de obras, canteros, albañiles, carpinteros e ingenieros.                                             |
+| C18 | Correos y mensajeros                                 | ✅      | Servicio público de Política Territorial.                                                                                  |
+| C19 | Funcionarios administrativos                         | ✅      | Administradores, recaudadores, contables, inspectores, secretarios, tasadores y escribanos.                                |
+| C20 | Oficios judiciales                                   | ⬜      | Justicia.                                                                                                                  |
+| C21 | Oficios relacionados con las artes y el patrimonio   | ⬜      | Cultura.                                                                                                                   |
+| C22 | Oficios fluviales y navegación                       | ✅      | Capitanes, pilotos, marineros, barqueros, estibadores y otros.                                                             |
+| C23 | Comunicadores arcanos                                | —      | Descartado como oficio independiente; servicio de practicantes autorizados.                                                |
 
 ## D. Territorio, comunicaciones e infraestructuras
 
@@ -118,17 +118,17 @@ Criterio: las propuestas no cuestionadas en la respuesta siguiente se consideran
 
 ## F. Bloques de trabajo futuros
 
-| ID | Tema | Estado | Observaciones |
-|---|---|---|---|
-| F01 | Producción agrícola, ganadera y alimentación sin luz solar | 🟡 | Cultivos iluminados y hongos en superficie o subsuelo; adaptación natural, costes y producción pendientes. |
-| F02 | Diseño arquitectónico y mecánico de El Cronarca | ⬜ | Ilustración futura. |
-| F03 | Posible construcción de Faros adicionales tras la catástrofe de Sinar | 📖 | Iniciativa todavía no aprobada dentro de la historia. |
-| F04 | Protocolos funerarios y recuperación de fallecidos | 🟡 | Prevención de Hambrientos e Inmateriales; muertes fuera de zonas protegidas. |
-| F05 | Doctrina y regulación de la magia | 🟡 | Doctrina y regulación confirmadas; queda mecánica de corrupción. |
-| F06 | Equipamiento funerario de emergencia | 🟡 | Clavo pequeño con efecto inspirado en Gentle Repose para impedir reanimación; nombre Clavo de Quietud o Contención (propuesta: Quietud). Pendiente equivalente espiritual del Sudario. |
-| F07 | Iluminación agrícola e invernaderos | 🟡 | Luminarias del Sol Velado: luz vivificante no solar ni purificadora, sin ascuas sagradas. Pendientes fabricación y mantenimiento. |
-| F08 | Ganadería y dieta | 🟡 | Fauna adaptada, ganadería y dieta; sin importaciones habituales; fruta de lujo cultivada en Edén. |
-| F09 | Adaptación de fauna y flora a la oscuridad | 🟡 | Bestias: criaturas preexistentes que sobrevivieron mutando por la maldición; no creadas por ella ni no-muertas. Flora y otras especies pendientes. |
+| ID  | Tema                                                                  | Estado | Observaciones                                                                                                                                                                          |
+| --- | --------------------------------------------------------------------- | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| F01 | Producción agrícola, ganadera y alimentación sin luz solar            | 🟡     | Cultivos iluminados y hongos en superficie o subsuelo; adaptación natural, costes y producción pendientes.                                                                             |
+| F02 | Diseño arquitectónico y mecánico de El Cronarca                       | ⬜      | Ilustración futura.                                                                                                                                                                    |
+| F03 | Posible construcción de Faros adicionales tras la catástrofe de Sinar | 📖     | Iniciativa todavía no aprobada dentro de la historia.                                                                                                                                  |
+| F04 | Protocolos funerarios y recuperación de fallecidos                    | 🟡     | Prevención de Hambrientos e Inmateriales; muertes fuera de zonas protegidas.                                                                                                           |
+| F05 | Doctrina y regulación de la magia                                     | 🟡     | Doctrina y regulación confirmadas; queda mecánica de corrupción.                                                                                                                       |
+| F06 | Equipamiento funerario de emergencia                                  | 🟡     | Clavo pequeño con efecto inspirado en Gentle Repose para impedir reanimación; nombre Clavo de Quietud o Contención (propuesta: Quietud). Pendiente equivalente espiritual del Sudario. |
+| F07 | Iluminación agrícola e invernaderos                                   | 🟡     | Luminarias del Sol Velado: luz vivificante no solar ni purificadora, sin ascuas sagradas. Pendientes fabricación y mantenimiento.                                                      |
+| F08 | Ganadería y dieta                                                     | 🟡     | Fauna adaptada, ganadería y dieta; sin importaciones habituales; fruta de lujo cultivada en Edén.                                                                                      |
+| F09 | Adaptación de fauna y flora a la oscuridad                            | 🟡     | Bestias: criaturas preexistentes que sobrevivieron mutando por la maldición; no creadas por ella ni no-muertas. Flora y otras especies pendientes.                                     |
 
 ## F05. Magia en Svitanie
 
@@ -146,21 +146,21 @@ Criterio: las propuestas no cuestionadas en la respuesta siguiente se consideran
 
 ## G. Órdenes de noctívagos y Noditas
 
-| ID | Tema | Estado | Observaciones |
-|---|---|---|---|
-| G01 | Lucero del Alba | 🟡 | Hambrientos; sede Lioncourt tras caída de Sinar. Todos los noctívagos definidos desde Agatha hasta Victoria pertenecen a esta orden. |
-| G02 | Lirio de Plata | 🟡 | Malditos; sanadores; lirio detecta corrupción, no la absorbe. Tratamiento complejo/costoso pendiente. |
-| G03 | Sudario | 🟡 | Inmateriales; protección espiritual de cadáveres y captura de materia incorpórea para Asimilación pendientes. |
-| G04 | Ojo del Crepúsculo | 🟡 | Bestias; exploración, rastreo y ecología. Bestias mutadas a partir de fauna preexistente. |
-| G05 | Sol Velado | 🟡 | Engendros (asignación actual, en revisión); investigación de la maldición, captura y neutralización. |
-| G06 | Lámpara de la Última Vigilia | 🟡 | Consumidos (asignación actual, en revisión); protección ambiental, llamas y rescate. |
-| G07 | Incensario Solar | 🟡 | Cultistas; posible investigación de noctívagos renegados, límites con Caídos y Justicia pendientes. |
-| G08 | Equipamiento y prácticas comunes | 🟡 | Rito de la Ceniza, Clavos, futuro instrumento espiritual; protocolos pendientes. |
-| G09 | Asimilación | 🟡 | Disciplina originaria del Lucero y difundida a las órdenes; preparación ritual previa y consunción en momentos críticos; efectos breves físicos/sensoriales y cambios visibles. Variantes de las últimas tres órdenes pendientes. |
-| G10 | Adaptación a D&D 5.5 | ⬜ | Consultar DJ; ejemplos abiertos, sin catálogo cerrado ni reglas impuestas. |
-| G11 | Clasificación de Noditas | 🟡 | Siete categorías recuperadas de Noditas.zip; revisar posible redistribución sin darla por aprobada. |
-| G12 | Distribución de competencias | 🟡 | Evaluar Sol Velado/Última Vigilia, tratamiento por Lirio, Vacíos/Caídos e Incensario; no se ha cambiado ninguna asignación. |
-| G13 | Inhibición en máquinas de desvelado | 🟡 | Posible vínculo entre materia de Engendros, tolerancia a maldición y neutralización de maldición extraída. |
+| ID  | Tema                                | Estado | Observaciones                                                                                                                                                                                                                     |
+| --- | ----------------------------------- | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| G01 | Lucero del Alba                     | 🟡     | Hambrientos; sede Lioncourt tras caída de Sinar. Todos los noctívagos definidos desde Agatha hasta Victoria pertenecen a esta orden.                                                                                              |
+| G02 | Lirio de Plata                      | 🟡     | Malditos; sanadores; lirio detecta corrupción, no la absorbe. Tratamiento complejo/costoso pendiente.                                                                                                                             |
+| G03 | Sudario                             | 🟡     | Inmateriales; protección espiritual de cadáveres y captura de materia incorpórea para Asimilación pendientes.                                                                                                                     |
+| G04 | Ojo del Crepúsculo                  | 🟡     | Bestias; exploración, rastreo y ecología. Bestias mutadas a partir de fauna preexistente.                                                                                                                                         |
+| G05 | Sol Velado                          | 🟡     | Engendros (asignación actual, en revisión); investigación de la maldición, captura y neutralización.                                                                                                                              |
+| G06 | Lámpara de la Última Vigilia        | 🟡     | Consumidos (asignación actual, en revisión); protección ambiental, llamas y rescate.                                                                                                                                              |
+| G07 | Incensario Solar                    | 🟡     | Cultistas; posible investigación de noctívagos renegados, límites con Caídos y Justicia pendientes.                                                                                                                               |
+| G08 | Equipamiento y prácticas comunes    | 🟡     | Rito de la Ceniza, Clavos, futuro instrumento espiritual; protocolos pendientes.                                                                                                                                                  |
+| G09 | Asimilación                         | 🟡     | Disciplina originaria del Lucero y difundida a las órdenes; preparación ritual previa y consunción en momentos críticos; efectos breves físicos/sensoriales y cambios visibles. Variantes de las últimas tres órdenes pendientes. |
+| G10 | Adaptación a D&D 5.5                | ⬜      | Consultar DJ; ejemplos abiertos, sin catálogo cerrado ni reglas impuestas.                                                                                                                                                        |
+| G11 | Clasificación de Noditas            | 🟡     | Siete categorías recuperadas de Noditas.zip; revisar posible redistribución sin darla por aprobada.                                                                                                                               |
+| G12 | Distribución de competencias        | 🟡     | Evaluar Sol Velado/Última Vigilia, tratamiento por Lirio, Vacíos/Caídos e Incensario; no se ha cambiado ninguna asignación.                                                                                                       |
+| G13 | Inhibición en máquinas de desvelado | 🟡     | Posible vínculo entre materia de Engendros, tolerancia a maldición y neutralización de maldición extraída.                                                                                                                        |
 
 ### G01. Lucero del Alba
 

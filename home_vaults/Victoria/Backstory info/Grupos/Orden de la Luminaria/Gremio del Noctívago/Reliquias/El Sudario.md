@@ -15,3 +15,4 @@ El **Santo Sudario** retiene la **luz que revela** a los Inmateriales.
 
 #TODO 
 Definir mejor qué hace la orden y en qué consiste la reliquia. 
+Los inmateriales pueden atacar a las criaturas, así que algo en ellos es capaz de interactuar con cosas físicas a pesar de su naturaleza inmaterial. 
