@@ -16,6 +16,8 @@ tags:
   - "#Grupo"
   - Gremio
 ---
+![[Lámpara de la Última Vigilia logo.png]]
+
 - travesías por el [[Arterial]] para la re-ignición de los [[Faros de la Luminaria]] 
 	- anual?
 - fabricación de [[Lámpara de Vigilia]]

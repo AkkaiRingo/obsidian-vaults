@@ -71,7 +71,7 @@ La Llama Sempiterna intenta acallar la oscuridad con una luz brillante y aplasta
 		- [x] Sanidad
 		- [x] Economía, Comercio y Empresa
 		- [x] Política Territorial 
-- [x] [[Orden del Lucero del Alba]]
+- [x] [[Images/Orden del Lucero del Alba]]
 	- [x] Líder? --> sacerdote/párroco de [[Lioncourt]] ?? --> [[Adrian Soriano]]
 - [x] [[Noditas]] ??
 	- [x] Cómo se llama la magia [[Efímera]] que usan los [[Gremio del Noctívago|Noctívagos]], derivada de la que usan los [[Noditas]] ?? --> antónimo de [[Sempiterna]]? [[Efímera]]? [[Efímera|Poderes Oscuros]]

@@ -3,7 +3,7 @@ Líder:
 Agrupación: Familia
 Afiliación:
   - "[[Orden de la Luminaria]]"
-  - "[[Orden del Lucero del Alba]]"
+  - "[[Images/Orden del Lucero del Alba]]"
 Ubicación: "[[Sinar]]"
 Miembros:
   - "[[Emilio Cedrón]]"

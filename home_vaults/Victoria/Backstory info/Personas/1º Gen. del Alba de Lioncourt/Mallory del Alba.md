@@ -11,7 +11,7 @@ F. Fraternales:
 Pareja: "[[Dorian del Alba]]"
 F. Filiales:
 Familia:
-  - "[[Orden del Lucero del Alba|del Alba]]"
+  - "[[Images/Orden del Lucero del Alba|del Alba]]"
 tags:
   - Persona
 aliases:

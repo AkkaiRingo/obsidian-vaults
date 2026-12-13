@@ -16,6 +16,8 @@ tags:
   - "#Grupo"
   - Gremio
 ---
+![[Sol Velado logo.png]]
+
 Se considera la primera orden de [[Gremio del Noctívago|Noctívagos]], fundada por [[Ismael Orellana]]. 
 
 - investigadores

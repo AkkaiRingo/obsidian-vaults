@@ -15,4 +15,6 @@ tags:
   - "#Grupo"
   - Gremio
 ---
+![[Ojo del Crepúsculo logo.png]]
+
 Fue la primera orden de [[Gremio del Noctívago|noctívagos]], fundada por [[Ismael Orellana]]. 

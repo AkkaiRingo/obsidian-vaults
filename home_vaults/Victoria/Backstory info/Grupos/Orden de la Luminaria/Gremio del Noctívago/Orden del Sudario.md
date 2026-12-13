@@ -15,3 +15,4 @@ tags:
   - "#Grupo"
   - Gremio
 ---
+![[Sudario logo.png]]

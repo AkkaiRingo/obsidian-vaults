@@ -1,8 +1,13 @@
 ---
 Género:
 Raza:
+Estado:
 Profesión:
-Lugar:
+Afiliación: []
+Afiliación anterior: []
+L. Nacimiento:
+L. Residencia:
+L. Destino:
 F. Paternales:
 F. Fraternales:
 Pareja:
@@ -13,3 +18,7 @@ tags:
 aliases:
 imagen:
 ---
+
+> [!galeria]+ Etapas del personaje
+> ![[Imagen.png]]
+> *1501*

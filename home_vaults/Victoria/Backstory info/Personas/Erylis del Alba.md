@@ -12,7 +12,7 @@ Pareja: N/A
 F. Filiales:
   - N/A
 Familia:
-  - "[[Orden del Lucero del Alba|del Alba]]"
+  - "[[Images/Orden del Lucero del Alba|del Alba]]"
 tags:
   - Persona
 aliases:

@@ -15,6 +15,7 @@ tags:
   - "#Grupo"
   - Gremio
 ---
+![[Lirio de Plata logo.png]]
 - lirio de plata para ver si la corrupción de una criatura es reversible
 - [[Aguja de Plata]] para almacenar sangre limpia durante mucho tiempo
 	- se activa una jeringuilla para inyectar 

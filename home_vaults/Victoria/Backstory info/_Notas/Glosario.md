@@ -6,7 +6,7 @@ Pinterest: [https://pin.it/1DhSganDR](https://pin.it/1DhSganDR) 
 #### Lugares
 | Nombre                       | Notas                                                                                                                                  |
 | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| [[Faro del Lucero del Alba]] | [[Faro del Lucero del Alba\|Faro]] de [[Jonathan del Alba\|Jonathan]] y [[Victoria del Alba\|Victoria]], [[Orden del Lucero del Alba]] |
+| [[Faro del Lucero del Alba]] | [[Faro del Lucero del Alba\|Faro]] de [[Jonathan del Alba\|Jonathan]] y [[Victoria del Alba\|Victoria]], [[Images/Orden del Lucero del Alba]] |
 | [[Castillo de Bescond]]      | Castillo de la [[Familia Bescond]]                                                                                                     |
 | [[Lioncourt]]                | Pueblo de [[Victoria del Alba\|Victoria]]                                                                                              |
 | [[Bosque de Lilitu]]         | Bosque al rededor de [[Lioncourt]]                                                                                                     |
@@ -33,7 +33,7 @@ Pinterest: [https://pin.it/1DhSganDR](https://pin.it/1DhSganDR) 
 | [[Orden de la Luminaria]]     | Organización que rige [[Svitanie]], compuesto de órdenes de [[Gremio del Noctívago\|noctívagos]], seguidores de [[Amaunator]] |
 | [[Gremio del Noctívago]]                 | Cazadores de monstruos de la [[Orden de la Luminaria]]                                                             |
 | [[La Cúpula]]                 | Cúpula de líderes del [[Orden de la Luminaria]], asentada en [[Edén]]                                              |
-| [[Orden del Lucero del Alba]] | Orden de la [[Orden de la Luminaria]], asentada en [[Lioncourt]]                                                   |
+| [[Images/Orden del Lucero del Alba]] | Orden de la [[Orden de la Luminaria]], asentada en [[Lioncourt]]                                                   |
 | [[Familia Bescond]]           | Familia regente de [[Lioncourt]]                                                                                   |
 | [[Corte de Vairae]]           | Corte de [[Vampiros\|vampiros]] de [[Svitanie]]                                                                    |
 | [[Clan Astar]]                | Clan de [[Alastor Val Astar]]                                                                                      |

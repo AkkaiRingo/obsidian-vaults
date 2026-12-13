@@ -74,7 +74,7 @@ Estado de agenda, no certificación de exhaustividad. Todas las fichas requieren
 - F05.7 ✅ [[Supresión solar]]
 - F05.8 ✅ [[Artefactos mágicos]]
 - F05.9 ✅ [[Fuentes de luz]]
-- G01 ✅ [[Orden del Lucero del Alba]]
+- G01 ✅ [[Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/G Ordenes y Noditas/Orden del Lucero del Alba]]
 - G02 🟡 [[Lirio de Plata]]
 - G03 🟡 [[Sudario]]
 - G04 🟡 [[Ojo del Crepúsculo]]

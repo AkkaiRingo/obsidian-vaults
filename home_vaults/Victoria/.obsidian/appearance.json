@@ -3,7 +3,8 @@
   "cssTheme": "Prism",
   "theme": "obsidian",
   "enabledCssSnippets": [
-    "justify"
+    "justify",
+    "Svitanie"
   ],
   "showRibbon": true
 }

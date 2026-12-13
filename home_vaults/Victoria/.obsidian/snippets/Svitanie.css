@@ -1,0 +1,157 @@
+/* Svitanie v7 — Prism / Raven */
+.callout[data-callout="narrativa"] { --sv-color: 155,100,210; --callout-color: 155,100,210 !important; --callout-icon: lucide-book-open; }
+.callout[data-callout="relacion"] { --sv-color: 200,85,130; --callout-color: 200,85,130 !important; --callout-icon: lucide-heart; }
+.callout[data-callout="interpretacion"] { --sv-color: 50,155,155; --callout-color: 50,155,155 !important; --callout-icon: lucide-drama; }
+.callout[data-callout="secreto"] { --sv-color: 190,65,65; --callout-color: 190,65,65 !important; --callout-icon: lucide-eye-off; }
+.callout[data-callout="todo"] { --sv-color: 215,160,50; --callout-color: 215,160,50 !important; --callout-icon: lucide-clipboard-list; }
+
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"]) {
+ background: rgba(var(--sv-color), .09) !important;
+ border: 1px solid rgba(var(--sv-color), .55) !important;
+ border-radius: 8px !important;
+ box-shadow: none !important;
+ padding: 10px 12px !important;
+}
+body .callout[style] { /* no global overrides */ }
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"]) > :is(.callout-title,.callout-content) {
+ background: transparent !important; border: 0 !important; box-shadow: none !important; outline: none !important; border-radius: 0 !important; padding: 0 !important;
+}
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"]) > .callout-title :is(.callout-title-inner,.callout-icon,.callout-fold,svg) { color: rgb(var(--sv-color)) !important; }
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"]) > .callout-content > p:first-child { margin-top: .65em; }
+/* Reading mode: float paragraph wrapper when image stands alone. */
+.markdown-rendered p:has(> .image-embed[alt^="right"]:only-child) { float: right; width: fit-content; max-width: 42%; margin: .25em 0 1em 1.25em; }
+.markdown-rendered p:has(> .image-embed[alt^="left"]:only-child) { float: left; width: fit-content; max-width: 42%; margin: .25em 1.25em 1em 0; }
+.markdown-rendered .image-embed[alt^="right"] { float: right; max-width: 42%; margin: .25em 0 1em 1.25em; }
+.markdown-rendered .image-embed[alt^="left"] { float: left; max-width: 42%; margin: .25em 1.25em 1em 0; }
+.markdown-rendered p:has(> .image-embed:only-child) > .image-embed:is([alt^="right"],[alt^="left"]) { float: none; max-width: 100%; margin: 0; }
+.markdown-rendered .image-embed[alt^="center"] { display: block; text-align: center; margin: 1em auto; }
+.markdown-rendered .image-embed img { max-width: 100%; height: auto; }
+.markdown-rendered :is(h1,h2,h3,h4) { clear: both; }
+/* Live Preview: alignment only, not text wrapping across editor lines. */
+.markdown-source-view.is-live-preview .image-embed[alt^="right"] { display:block; width:fit-content; max-width:42%; margin-left:auto; }
+.markdown-source-view.is-live-preview .image-embed[alt^="left"] { display:block; width:fit-content; max-width:42%; margin-right:auto; }
+.markdown-source-view.is-live-preview .image-embed[alt^="center"] { display:block; width:fit-content; max-width:100%; margin-inline:auto; }
+/* Optional two-column layout, native callout rendering in both modes. */
+.callout[data-callout="ilustracion"] { --callout-icon: lucide-image; background:transparent !important; border:0 !important; box-shadow:none !important; padding:0 !important; }
+.callout[data-callout="ilustracion"] > .callout-title { display:none !important; }
+.callout[data-callout="ilustracion"] > .callout-content { display:grid !important; grid-template-columns:minmax(0,1fr) minmax(0,30%); gap:1em; align-items:start; background:transparent !important; border:0 !important; box-shadow:none !important; padding:0 !important; }
+.callout[data-callout="ilustracion"] > .callout-content > p { margin:0; }
+.callout[data-callout="ilustracion"] img { width:100%; height:auto; }
+/* Gallery: one paragraph per image and caption (single newline). */
+.callout[data-callout="galeria"] { --callout-color:128,128,128; --callout-icon:lucide-images; }
+.callout[data-callout="galeria"] > .callout-content { display:grid !important; grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr)); gap:12px; align-items:start; }
+.callout[data-callout="galeria"] > .callout-content > p { margin:0; min-width:0; text-align:center; }
+.callout[data-callout="galeria"] .image-embed { display:block !important; width:100% !important; aspect-ratio:2/3; margin:0 0 .5em !important; }
+.callout[data-callout="galeria"] .image-embed img { display:block !important; width:100% !important; height:100% !important; max-height:none !important; max-width:100% !important; object-fit:contain !important; }
+@media(max-width:600px) {
+ .markdown-rendered p:has(> .image-embed:is([alt^="right"],[alt^="left"]):only-child), .markdown-rendered .image-embed:is([alt^="right"],[alt^="left"]) { float:none; max-width:100%; margin:1em auto; text-align:center; }
+ .markdown-source-view.is-live-preview .image-embed:is([alt^="right"],[alt^="left"]) { max-width:100%; margin-inline:auto; }
+ .callout[data-callout="ilustracion"] > .callout-content { grid-template-columns:1fr; }
+}
+
+/* v4 — Prism layout fixes. Preserve the five narrative callouts. */
+body .callout[data-callout="ilustracion"] {
+  overflow: visible !important;
+  height: auto !important;
+  max-height: none !important;
+  margin-block: 1em !important;
+}
+body .callout[data-callout="ilustracion"] > .callout-content {
+  position: static !important;
+  transform: none !important;
+  inset: auto !important;
+  overflow: visible !important;
+  height: auto !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 8px 0 !important;
+  align-content: start !important;
+  align-items: start !important;
+}
+body .callout[data-callout="ilustracion"] > .callout-content > p {
+  position: static !important;
+  transform: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-width: 0;
+  overflow: visible !important;
+  line-height: var(--line-height-normal, 1.5) !important;
+}
+body .callout[data-callout="ilustracion"] > .callout-content > p:first-child { padding-top: 2px !important; }
+body .callout[data-callout="ilustracion"] .image-embed { display:block; margin:0 !important; }
+body .callout[data-callout="ilustracion"] img { display:block; }
+
+/* Gallery: same single-border visual language, neutral silver. */
+body .callout[data-callout="galeria"] {
+  --sv-color: 150, 150, 160;
+  --callout-color: 150, 150, 160 !important;
+  background: rgba(var(--sv-color), .07) !important;
+  border: 1px solid rgba(var(--sv-color), .55) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  padding: 10px 12px !important;
+}
+body .callout[data-callout="galeria"] > :is(.callout-title,.callout-content) {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: none !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+body .callout[data-callout="galeria"] > .callout-title :is(.callout-title-inner,.callout-icon,.callout-fold,svg) { color: rgb(var(--sv-color)) !important; }
+body .callout[data-callout="galeria"] > .callout-content { padding-top: 16px !important; padding-bottom: 4px !important; gap: 16px !important; }
+body .callout[data-callout="galeria"] .image-embed { display: grid !important; place-items: center; aspect-ratio: 2 / 3; overflow: hidden; }
+body .callout[data-callout="galeria"] .image-embed img { width: 100% !important; height: 100% !important; object-fit: contain !important; }
+/* Optional full-frame gallery, explicitly requested per callout. */
+body .callout[data-callout="galeria"][data-callout-metadata="recorte"] .image-embed img { object-fit: cover !important; }
+
+/* v5 — justified illustration text and explicit gallery image sizing. */
+body .callout[data-callout="ilustracion"] > .callout-content > p:not(:has(> .image-embed:only-child)) {
+  text-align: justify !important;
+  text-align-last: start !important;
+}
+/* A definite frame with an absolutely positioned image prevents intrinsic
+   image dimensions from expanding the grid track and being clipped. */
+body .callout[data-callout="galeria"] .image-embed {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 2 / 3 !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+body .callout[data-callout="galeria"] .image-embed img {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  box-sizing: border-box !important;
+}
+body .callout[data-callout="galeria"][data-callout-metadata="recorte"] .image-embed img {
+  object-fit: cover !important;
+}
+
+/* v7 — separation only on expanded callouts with content. */
+body .callout[data-callout]:not([data-callout="ilustracion"]):not([data-callout="galeria"]):not(.is-collapsed) > .callout-content:not(:empty) {
+  margin-top: 8px !important;
+}
+body .callout[data-callout]:not([data-callout="ilustracion"]):not([data-callout="galeria"]) > .callout-content > :first-child {
+  margin-top: 0 !important;
+}

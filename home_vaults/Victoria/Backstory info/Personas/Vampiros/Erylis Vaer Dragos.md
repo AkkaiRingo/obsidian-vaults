@@ -23,7 +23,7 @@ aliases:
   - Erylis Vas Astar
 imagen: "[[Erylis Vaer Dragos.png]]"
 ---
-Erylis ha vivido una vida de traiciones. Creció en [[Sinar]] bajo la tutela del [[Faros de la Luminaria|Faro]], creciendo para convertirse en una [[Gremio del Noctívago|noctívaga]] de la [[Orden del Lucero del Alba]]. 
+Erylis ha vivido una vida de traiciones. Creció en [[Sinar]] bajo la tutela del [[Faros de la Luminaria|Faro]], creciendo para convertirse en una [[Gremio del Noctívago|noctívaga]] de la [[Images/Orden del Lucero del Alba]]. 
 
 Dejó su orden para convertirse en un [[Vampiros|vampiro]] a las órdenes de [[Astoria Vas Astar]], a la que acabó traicionando a su vez para maquinar el ataque a [[Sinar]] junto con el [[Clan Dragos]]. Le ofrecieron unirse a ellos a cambio, como una de las únicas supervivientes al ataque. 
 
