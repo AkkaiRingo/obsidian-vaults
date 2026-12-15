@@ -17,6 +17,12 @@ tags:
 Orden religiosa de seguidores de [[Amaunator]] que rige [[Svitanie]]. Está liderada por la cámara de obispos conocida como [[La Cúpula]], siendo la líder de todos ellos [[Aurora]]. 
 Su objetivo principal es quitar la [[Maldición del Eclipse]] que asola [[Svitanie]] para devolver la luz [[Sempiterna]] del sol de [[Amaunator]] a estas tierras. 
 
+## Organización y gobierno
+
+La Luminaria ejerce el gobierno religioso y civil de [[Svitanie]]. Su autoridad central se articula a través de [[La Cúpula]] y los [[Ministerios|ocho ministerios]]. En el territorio, la administración se organiza en diócesis, bajo la supervisión de los [[Sacerdote|sacerdotes]], en colaboración con los [[Regente|regentes]] locales.
+
+El servicio público se integra en la estructura de la orden mediante los [[Lazarillo|lazarillos]] y los [[Cirio|cirios]]. Los [[Faros de la Luminaria|Faros]] y el [[Gremio del Noctívago]] dependen de [[Educación]]; la actividad militar de la [[Damas de la Llama Sempiterna|Llama Sempiterna]] corresponde a [[Defensa]].
+
 ## Grupos miembros
 ```dataview 
 table Agrupación, Líder, Ubicación

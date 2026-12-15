@@ -9,7 +9,7 @@ F. Fraternales:
 Pareja: "[[Octavio del Alba]]"
 F. Filiales:
 Familia:
-  - "[[Images/Orden del Lucero del Alba|del Alba]]"
+  - "[[Orden del Lucero del Alba|del Alba]]"
 tags:
   - Persona
 aliases:
@@ -18,7 +18,7 @@ aliases:
 imagen: "[[11_Reginald_4.1.png]]"
 Estado:
 Afiliación:
-  - "[[Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba|Orden del Lucero del Alba]]"
+  - "[[Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba/Orden del Lucero del Alba|Orden del Lucero del Alba]]"
 Afiliación anterior: []
 L. Nacimiento:
 L. Residencia:

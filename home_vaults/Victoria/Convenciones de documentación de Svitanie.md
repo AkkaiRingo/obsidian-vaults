@@ -1,3 +1,5 @@
+# Convenciones de documentación de Svitanie
+
 ## Referencia temporal
 
 El año de referencia es **1501**, inicio de la campaña. Las propiedades describen la situación del personaje en ese momento, salvo aquellas expresamente históricas. Los acontecimientos anteriores se desarrollan en el cuerpo de la nota. No se asignarán fechas exactas a acontecimientos cuya datación no esté confirmada.
@@ -20,7 +22,9 @@ Utilizar enlaces internos en todas las menciones a conceptos y personajes con no
 [[Agatha del Alba|Agatha]]
 ```
 
-Cada concepto debe desarrollarse principalmente en su propia nota. En las demás fichas se incluirá únicamente el contexto pertinente y el enlace correspondiente. Evitar duplicar explicaciones extensas. Respetar los nombres reales de los archivos y distinguir personajes homónimos.
+Dentro de tablas Markdown, escapar el separador de alias de los enlaces internos: `[[Orden del Lucero del Alba\|Lucero del Alba]]`. Fuera de las tablas, utilizar la sintaxis habitual.
+
+Cada dato debe desarrollarse en la nota más específica que le corresponda. Las fichas generales deben limitarse al contexto propio, una definición breve de los conceptos subordinados y los enlaces a sus notas. No repetir funcionamiento, efectos, limitaciones ni ejemplos que ya se desarrollen en una ficha específica. Al crear una nota subordinada, revisar si procede retirar detalles de la nota general, sin eliminar información única. Respetar los nombres reales de los archivos y distinguir personajes homónimos.
 
 ## Personajes
 

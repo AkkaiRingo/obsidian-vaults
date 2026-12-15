@@ -3,13 +3,15 @@
 La Llama Sempiterna intenta acallar la oscuridad con una luz brillante y aplastante; los noctívagos vagan en la oscuridad para encontrar su núcleo y erradicarla de raíz.
 
 - [x] Buscar plugin para hacer timelines
-- [ ] Vampiros piratas (disidentes, [[Arterial]])
-- [ ] Vampiros renegados (Hematófagos que han sido expulsados de su clan, o lo han perdido)
-- [ ] Vampiros que han cambiado de clan
+- [ ] Vampiros exiliados:
+	- [ ] Vampiros piratas (disidentes, [[Arterial]])
+	- [ ] Vampiros renegados (Hematófagos que han sido expulsados de su clan, o lo han perdido)
+	- [ ] Vampiros que han cambiado de clan
 - [ ] Ordenar en bubbles la info de la [[1º Gen. del Alba de Lioncourt]]
 - [ ] Gremios/Oficios --> asociados a obispos o a ministerios?
 - [ ] organizar reliquias y artefactos mágicos
 	- [ ] diferenciar versiones modernas de las originales?
+- [ ] relaciones de los niños de la [[1º Gen. del Alba de Lioncourt]]
 #### Imágenes
 - [x] [[Astoria Vas Astar|Astoria]]
 - [x] [[Nathaniel del Alba]]
@@ -71,7 +73,7 @@ La Llama Sempiterna intenta acallar la oscuridad con una luz brillante y aplasta
 		- [x] Sanidad
 		- [x] Economía, Comercio y Empresa
 		- [x] Política Territorial 
-- [x] [[Images/Orden del Lucero del Alba]]
+- [x] [[Orden del Lucero del Alba]]
 	- [x] Líder? --> sacerdote/párroco de [[Lioncourt]] ?? --> [[Adrian Soriano]]
 - [x] [[Noditas]] ??
 	- [x] Cómo se llama la magia [[Efímera]] que usan los [[Gremio del Noctívago|Noctívagos]], derivada de la que usan los [[Noditas]] ?? --> antónimo de [[Sempiterna]]? [[Efímera]]? [[Efímera|Poderes Oscuros]]

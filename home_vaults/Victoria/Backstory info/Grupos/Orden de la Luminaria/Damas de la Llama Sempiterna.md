@@ -7,6 +7,7 @@ Ubicación: "[[Edén]]"
 Miembros:
 aliases:
   - Caballeros de la Llama Sempiterna
+  - Llama Sempiterna
 tags:
   - "#Grupo"
 ---

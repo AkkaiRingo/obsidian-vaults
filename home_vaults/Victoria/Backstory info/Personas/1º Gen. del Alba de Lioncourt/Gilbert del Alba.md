@@ -12,7 +12,7 @@ F. Fraternales:
 Pareja:
 F. Filiales:
 Familia:
-  - "[[Images/Orden del Lucero del Alba|del Alba]]"
+  - "[[Orden del Lucero del Alba|del Alba]]"
 tags:
   - Persona
 aliases:

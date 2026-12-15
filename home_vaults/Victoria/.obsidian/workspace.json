@@ -4,78 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "48e1609d7b3107f5",
+        "id": "1cbbc29bd662b5c8",
         "type": "tabs",
         "children": [
           {
-            "id": "7f6823f76524fd29",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Backstory info/_Notas/Work folder/TODO.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "TODO"
-            }
-          },
-          {
-            "id": "6c857078ca879ff2",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Agenda.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "Agenda"
-            }
-          },
-          {
-            "id": "2522f7d89c3e4edc",
+            "id": "508fb0396617e47b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Reliquias/El Lucero del Alba.md",
+                "file": "Agenda_Svitanie_2026-12-16.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "El Lucero del Alba"
-            }
-          }
-        ],
-        "currentTab": 2
-      },
-      {
-        "id": "22a39b014332710f",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "f0db842da09bf4d9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "El Lucero del Alba.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "El Lucero del Alba"
+              "title": "Agenda_Svitanie_2026-12-16"
             }
           }
         ]
@@ -112,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "aurora",
+                "query": "[[]]",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": false,
@@ -242,51 +186,52 @@
       "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
     }
   },
-  "active": "2522f7d89c3e4edc",
+  "active": "508fb0396617e47b",
   "lastOpenFiles": [
-    "Agenda.md",
-    "El Lucero del Alba.md",
     "Convenciones de documentación de Svitanie.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Incensario Solar.md",
+    "Guía de estilos de Svitanie.md",
+    "Backstory info/Grupos/Orden de la Luminaria/La Cúpula.md",
+    "Agenda_Svitanie_2026-12-16.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Orden de la Luminaria.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Orden de la Luminaria.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Damas de la Llama Sempiterna.md",
+    "Agenda_Svitanie_2026-12-16.md",
+    "Agenda.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba/Clavo de la Quietud.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba/Asimilación.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba/Rito de la Ceniza.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba/Hematurgia.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba/Artes de la Sangre.md",
+    "Artes de la Sangre(2).md",
+    "Backstory info/Personas/Nathaniel del Alba.md",
+    "Backstory info/Personas/Madelaine Bescond.md",
+    "Backstory info/Personas/Ismael Orellana.md",
+    "Backstory info/Personas/Emilio Cedrón.md",
+    "Backstory info/Personas/Adrian Soriano.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba/El Lucero del Alba.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Thaddeus del Alba.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Samara del Alba.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Reginald del Alba.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Octavio del Alba.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Nicodemus del Alba.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremios",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Sudario",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Sol Velado",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Ojo del Crepúsculo",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lirio de Plata",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Incensario Solar",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden de la Lámpara de la Última Vigilia",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lucero del Alba",
     "Images/Incensario Solar logo.png",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Gremio del Noctívago.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden de la Lámpara de la Última Vigilia.md",
     "Images/Lámpara de la Última Vigilia logo.png",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Sol Velado.md",
     "Images/Sol Velado logo.png",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Ojo del Crepúsculo.md",
     "Images/Ojo del Crepúsculo logo.png",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Sudario.md",
     "Images/Sudario logo.png",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Lirio de Plata.md",
     "Images/Lirio de Plata.png",
     "Images/Lirio de Plata logo.png",
     "Images/Lucero del Alba logo.png",
-    "Templates/Orden gremial.md",
-    "Orden gremial(1).md",
-    "Orden del Lucero del Alba(1).md",
-    "Guía de estilos de Svitanie.md",
-    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Reginald del Alba.md",
-    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Victoria del Alba.md",
-    "Templates/Persona.md",
-    "Sin título.md",
-    "Backstory info/_Notas/Timeline.md",
-    "Orden del Lucero del Alba.md",
-    "Images/Orden del Lucero del Alba.md",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/B Faros/Financiación de los Faros.md",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/B Faros/División del Lucero del Alba.md",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/B Faros/Caída y reconstrucción de Sinar.md",
     "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/G Ordenes y Noditas",
     "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/Fuentes originales/Noditas.zip",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/Fuentes originales",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/F Magia y cuestiones futuras",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/D Territorio",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/C Profesiones",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/B Faros",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/A Gobierno",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar",
-    "Svitanie_fichas_preliminares_2026-12-13",
     "Backstory info/Grupos/Noditas/Hambrientos/Vampiros/_Jerarquía Vampiros.canvas",
     "Images/19_Cassiel_4.1.png",
     "Images/19_Cassiel_2.1.png",
