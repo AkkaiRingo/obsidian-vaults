@@ -117,7 +117,7 @@ La integración narrativa es transversal a todos los bloques. Los siguientes ide
 | E07 | Gilbert — Maestro farolero | ✅ | | No aplica |
 | E08 | Cassiel — Archivista y cronista | ✅ | | No aplica |
 | E09 | Thaddeus — Llama Sempiterna | ✅ | | No aplica |
-| E10 | Nicodemus — Diocesano y regente | 🟡 | Confirmada la simultaneidad de cargos; Política Territorial como adscripción probable, no definitiva. | No aplica |
+| E10 | Nicodemus — Diocesano y regente | ✅ | Diocesano de Política Territorial y regente de Sinar. | No aplica |
 | E11 | Anastasia — Círculo de Aurora | ✅ | | No aplica |
 
 | E12 | Adaptación de fichas existentes | 🟡 | YAML de Persona, galerías, callouts de relación y revisión de afiliaciones y enlaces; conservar biografías. | Pendiente |
@@ -221,7 +221,7 @@ La integración narrativa es transversal a todos los bloques. Los siguientes ide
 
 - [x] Validar el papel del Ojo del Crepúsculo como orden de exploración y reconocimiento territorial (B09, C16, D06, D08).
 - [ ] Concretar las condiciones de acceso y obligaciones de los regentes (A06).
-- [ ] Confirmar la adscripción ministerial de Nicodemus (E10).
+- [x] Confirmada la adscripción de Nicodemus a Política Territorial (E10).
 - [ ] Definir los protocolos de recuperación y tratamiento de fallecidos (B13, C09, F04).
 - [x] Definir las comunicaciones mágicas mediante Sending y descartar el oficio independiente (D10, C23).
 - [ ] Completar los grupos profesionales de Sanidad, Justicia, Cultura y patrimonio (C13, C20, C21).
