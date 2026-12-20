@@ -7,7 +7,7 @@ Los Faros son construcciones edificadas en el centro de las ciudades principales
 
 Los Faros de cada ciudad son también custodiados por la orden de [[Gremio del Noctívago|noctívagos]] regente. Es donde ellos residen, y donde acogen a los niños que han quedado huérfanos tras los múltiples ataques que reciben de los [[Noditas]]. [[Orden de la Luminaria|La Luminaria]] insiste en que ningún niño acogido es un huérfano, porque pasa a ser hijo de [[Amaunator]]. 
 
-Los Faros tendrán asignado un [[Backstory info/Grupos/Orden de la Luminaria/Gremios/Guardián del Faro]], que será el [[Gremio del Noctívago|noctívago]] líder de la orden, y un [[Backstory info/Grupos/Orden de la Luminaria/Gremios/Prefecto del Faro]], [[Lazarillo|lazarillo]] a cargo de las tareas más administrativas. 
+Los Faros tendrán asignado un [[Guardián del Faro]], que será el [[Gremio del Noctívago|noctívago]] líder de la orden, y un [[Prefecto del Faro]], [[Lazarillo|lazarillo]] a cargo de las tareas más administrativas. 
 #### Funciones principales
 
 | Función                     | Responsabilidades                                                                                             |

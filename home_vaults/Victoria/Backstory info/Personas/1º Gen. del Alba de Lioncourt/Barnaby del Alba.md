@@ -3,7 +3,7 @@ Género: Hombre
 Raza: Humano
 Profesión:
   - "[[Lazarillo]]"
-  - Párroco
+  - "[[Párroco]]"
 Lugar: "[[Lioncourt]]"
 F. Paternales:
   - N/A

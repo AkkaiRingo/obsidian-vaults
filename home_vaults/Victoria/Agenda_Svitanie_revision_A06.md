@@ -27,11 +27,11 @@ Estado de documentación (independiente del desarrollo): **Validada**, **Por con
 | ID | Tema | Estado | Observaciones | Documentación |
 |---|---|---|---|---|---|---|
 | A01 | La Luminaria y la Cúpula | ✅ | Aurora y ocho obispos. | Validada (Cúpula; Luminaria con enlaces corregidos) |
-| A02 | Los ocho ministerios y sus competencias | ✅ | | Por consolidar |
-| A03 | Diócesis y organización territorial | ✅ | Vinculadas a los territorios protegidos por los Faros. | Por consolidar |
-| A04 | Sacerdotes | ✅ | Gobierno de la diócesis. | Por consolidar |
-| A05 | Párrocos | ✅ | Poblaciones menores; subordinados al sacerdote. | Por consolidar |
-| A06 | Familias nobles y regentes | 🟡 | Concretar acceso, atribuciones y obligaciones de la regencia. | Pendiente |
+| A02 | Los ocho ministerios y sus competencias | ✅ | | Validada |
+| A03 | Diócesis y organización territorial | ✅ | Vinculadas a los territorios protegidos por los Faros. | Validada |
+| A04 | Sacerdotes | ✅ | Gobierno de la diócesis. | Validada |
+| A05 | Párrocos | ✅ | Poblaciones menores; subordinados al sacerdote. | Validada |
+| A06 | Regente | 🟡 | Competencias generales definidas; acceso y obligaciones específicas pendientes de A15. | Pendiente de validación |
 | A07 | Diocesanos | ✅ | Cirios; representan a su obispo, normalmente desde Edén. | Por consolidar |
 | A08 | Delegados ministeriales | ✅ | Lazarillos; doble dependencia del sacerdote y diocesano. | Por consolidar |
 | A09 | Conflictos de jurisdicción | ✅ | Escalado a la Cúpula. | Por consolidar |
@@ -40,6 +40,7 @@ Estado de documentación (independiente del desarrollo): **Validada**, **Por con
 | A12 | Damas y Caballeros de la Llama Sempiterna | ✅ | | Por consolidar |
 | A13 | Relación entre la Llama Sempiterna y los noctívagos | ✅ | Métodos y objetivos diferenciados. | Por consolidar |
 | A14 | Percepción pública de los noctívagos | ✅ | Gratitud, temor a la corrupción y aprovechamiento político del miedo. | Por consolidar |
+| A15 | Nobleza y familias nobles | 🟡 | Linajes, títulos, privilegios, sucesión, legitimación y obligaciones de familias regentes. Desarrollo posterior. | Pendiente |
 
 ## B. Faros y noctívagos
 
@@ -220,7 +221,7 @@ La integración narrativa es transversal a todos los bloques. Los siguientes ide
 ## Próximas decisiones prioritarias
 
 - [x] Validar el papel del Ojo del Crepúsculo como orden de exploración y reconocimiento territorial (B09, C16, D06, D08).
-- [ ] Concretar las condiciones de acceso y obligaciones de los regentes (A06).
+- [ ] Desarrollar la nobleza y las familias nobles, incluyendo acceso y obligaciones específicas de la regencia (A15).
 - [x] Confirmada la adscripción de Nicodemus a Política Territorial (E10).
 - [ ] Definir los protocolos de recuperación y tratamiento de fallecidos (B13, C09, F04).
 - [x] Definir las comunicaciones mágicas mediante Sending y descartar el oficio independiente (D10, C23).
@@ -257,7 +258,7 @@ Orden del Lucero del Alba; El Lucero del Alba; Artes de la Sangre; Asimilación 
 ### Secuencia de consolidación
 
 1. A01: Orden de la Luminaria y La Cúpula (validadas, con corrección de enlaces en Luminaria).
-2. A02–A14: ministerios, jerarquía territorial, cargos, Lazarillos, Cirios, Llama Sempiterna y relación con noctívagos.
+2. A02–A15: ministerios, jerarquía territorial, cargos, Lazarillos, Cirios, Llama Sempiterna y relación con noctívagos.
 3. B: Faros, cargos, financiación, formación y organización.
 4. C: profesiones y servicios ya definidos.
 5. D: territorio, transporte y comunicaciones.

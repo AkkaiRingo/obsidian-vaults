@@ -4,22 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "72e3947fc4818c00",
+        "id": "a87dca6108c4c2f0",
         "type": "tabs",
         "children": [
           {
-            "id": "e6f9830e6538a679",
+            "id": "7f039977ecc6651b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sacerdote.md",
+                "file": "Regente.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Sacerdote"
+              "title": "Regente"
             }
           }
         ]
@@ -56,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "[[]]",
+                "query": "[Profesión] sacer",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": false,
@@ -81,7 +81,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 299.5
+    "width": 297.5
   },
   "right": {
     "id": "75e87a799dde3557",
@@ -186,10 +186,24 @@
       "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
     }
   },
-  "active": "e6f9830e6538a679",
+  "active": "7f039977ecc6651b",
   "lastOpenFiles": [
-    "Agenda_Svitanie_revision_A02.md",
+    "Agenda_Svitanie_revision_A06.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Párroco.md",
+    "Regente.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Barnaby del Alba.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Sacerdote.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Isabella del Alba.md",
+    "Backstory info/Personas/Adrian Soriano.md",
+    "Templates/Persona.md",
+    "Templates/Profesión.md",
+    "Templates/Overview.md",
+    "Templates/Grupo.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Gremio del Noctívago.md",
+    "Backstory info/Grupos/Grupos.md",
+    "Templates/Orden gremial.md",
     "Sacerdote.md",
+    "Agenda_Svitanie_revision_A02.md",
     "Backstory info/Grupos/Orden de la Luminaria/Diócesis.md",
     "Backstory info/Grupos/Orden de la Luminaria/Diócesis.md",
     "Backstory info/Grupos/Orden de la Luminaria/Cirio.md",
@@ -200,22 +214,8 @@
     "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Educación.md",
     "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Economía.md",
     "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Defensa.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Cultura.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Agricultura y Alimentación.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Sanidad 1.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Política Territorial 1.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Ministerios 1.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Justicia 1.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Educación 1.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Economía 1.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Defensa 1.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Cultura 1.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Agricultura y Alimentación 1.md",
-    "Backstory info/Grupos/Orden de la Luminaria/La Cúpula.md",
-    "Agenda_Svitanie_2026-12-16.md",
-    "A02_Ministerios/Ministerios.md",
     "A02_Ministerios",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremios",
+    "Backstory info/Grupos/Profesiones",
     "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Sudario",
     "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Sol Velado",
     "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Ojo del Crepúsculo",

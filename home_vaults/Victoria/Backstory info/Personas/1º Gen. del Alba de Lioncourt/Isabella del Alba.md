@@ -3,7 +3,7 @@ Género: Mujer
 Raza: Humano
 Profesión:
   - "[[Lazarillo]]"
-  - Sacerdote
+  - "[[Sacerdote]]"
 Lugar:
   - "[[Lioncourt]]"
   - "[[Sinar]]"

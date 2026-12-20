@@ -37,7 +37,7 @@ Durante el ataque a [[Sinar]], [[Nathaniel del Alba|Nathaniel]] fue el único [[
 Con la reactivación del [[Faros de la Luminaria|Faro]] de [[Sinar]], la mayoría de los [[Gremio del Noctívago|noctívagos]] de la orden se está trasladando a la ciudad. El [[Faro del Lucero del Alba]] de [[Lioncourt]] seguirá operativo y los [[Gremio del Noctívago|noctívagos]] de la [[1º Gen. del Alba de Lioncourt|primera generación de Lioncourt]] permanecerán allí.
 
 > [!narrativa]+ Organización en Lioncourt
-> [[Reginald del Alba|Reginald]] ejerce como [[Backstory info/Grupos/Orden de la Luminaria/Gremios/Guardián del Faro]] y [[Wilbur del Alba|Wilbur]] como [[Backstory info/Grupos/Orden de la Luminaria/Gremios/Prefecto del Faro]], bajo la autoridad del primero.
+> [[Reginald del Alba|Reginald]] ejerce como [[Guardián del Faro]] y [[Wilbur del Alba|Wilbur]] como [[Prefecto del Faro]], bajo la autoridad del primero.
 
 > [!todo]+ Autoridad entre las dos sedes
 > Definir la organización de la autoridad de la orden entre [[Sinar]] y [[Lioncourt]], incluida la dirección de la sede de [[Sinar]]. La propiedad Líder recoge provisionalmente a [[Reginald del Alba|Reginald]], cuya autoridad en [[Lioncourt]] está confirmada.
