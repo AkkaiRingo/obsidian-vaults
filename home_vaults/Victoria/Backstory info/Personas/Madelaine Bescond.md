@@ -3,7 +3,7 @@ Género: Mujer
 Raza: Humano
 Profesión:
   - Noble
-  - Regente
+  - "[[Regente]]"
 Lugar: "[[Lioncourt]]"
 F. Paternales:
   - "[[Louis Bescond]]"
@@ -20,10 +20,22 @@ tags:
   - Persona
 aliases:
   - Madelaine
+Estado:
+Afiliación: []
+Afiliación anterior: []
+L. Nacimiento:
+L. Residencia:
+L. Destino:
+imagen: "[[Madelaine Bescond 2.jpg]]"
 ---
-![[Madelaine Bescond.jpg]]
 
-![[Madelaine Bescond 2.jpg]]
+> [!galeria]+ Etapas del personaje
+> ![[Madelaine Bescond.jpg]]
+> *1471*
+> 
+> ![[Madelaine Bescond 2.jpg]]
+> *1501*
+
 
 No conoció a su madre, [[Claudia Bescond]], murió al poco de nacer ella. 
 Tras la muerte de su padre [[Louis Bescond]] por un ataque inesperado a manos de unos [[Vampiros|vampiros]], tuvo que asumir la posición de regente de [[Lioncourt]]. 

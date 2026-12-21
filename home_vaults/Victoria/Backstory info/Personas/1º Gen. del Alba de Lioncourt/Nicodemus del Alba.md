@@ -3,7 +3,7 @@ Género: Hombre
 Raza: Humano
 Profesión:
   - "[[Diocesano]]"
-  - Regente
+  - "[[Regente]]"
 Lugar:
   - "[[Lioncourt]]"
   - "[[Sinar]]"

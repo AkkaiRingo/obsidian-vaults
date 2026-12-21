@@ -3,7 +3,7 @@ Género: Hombre
 Raza: Humano
 Profesión:
   - "[[Gremio del Noctívago|Noctívago]]"
-  - Regente
+  - "[[Regente]]"
 Lugar: "[[Lioncourt]]"
 F. Paternales:
   - N/A
