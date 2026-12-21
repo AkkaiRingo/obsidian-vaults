@@ -8,18 +8,30 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7f039977ecc6651b",
+            "id": "6b6fa028f3619180",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Regente.md",
-                "mode": "source",
+                "file": "Backstory info/_Notas/Diario de Victoria.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Regente"
+              "title": "Diario de Victoria"
+            }
+          },
+          {
+            "id": "ecb301dfce2a4dbb",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Backstory info/_Notas/Timeline (old).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Timeline (old)"
             }
           }
         ]
@@ -56,7 +68,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "[Profesión] sacer",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": false,
@@ -186,34 +198,36 @@
       "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
     }
   },
-  "active": "7f039977ecc6651b",
+  "active": "6b6fa028f3619180",
   "lastOpenFiles": [
+    "Backstory info/_Notas/Timeline (old).md",
+    "Backstory info/_Notas/Diario de Victoria.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Jonathan del Alba.md",
+    "Backstory info/Personas/Adrian Soriano.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Maldición del Eclipse.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Supresión solar.md",
+    "Backstory info/_Notas/Arlene/Backstory.md",
+    "Backstory info/_Notas/Arlene/Arlene notas.md",
+    "Backstory info/_Notas/Arlene/Arlene familia.pdf",
+    "Backstory info/Lugares/Lugares.md",
+    "Backstory info/Grupos/Grupos.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/1º Gen. del Alba de Lioncourt.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Sacerdote.md",
+    "Backstory info/Grupos/Clanes/Clanes.md",
+    "Sin título.md",
+    "Templates/Persona.md",
+    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Victoria del Alba.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Sempiterna.md",
+    "Backstory info/Grupos/Noditas/Hambrientos/Vampiros/_Jerarquía Vampiros.canvas",
+    "Backstory info/_Notas/Timeline.md",
+    "Backstory info/Grupos/Orden de la Luminaria/_Jerarquía_Lumbre.excalidraw.md",
+    "Backstory info/Lugares/Lioncourt.md",
+    "Guía de estilos de Svitanie.md",
+    "Regente.md",
     "Agenda_Svitanie_revision_A06.md",
     "Backstory info/Grupos/Orden de la Luminaria/Párroco.md",
-    "Regente.md",
     "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Barnaby del Alba.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Sacerdote.md",
     "Backstory info/Personas/1º Gen. del Alba de Lioncourt/Isabella del Alba.md",
-    "Backstory info/Personas/Adrian Soriano.md",
-    "Templates/Persona.md",
-    "Templates/Profesión.md",
-    "Templates/Overview.md",
-    "Templates/Grupo.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Gremio del Noctívago.md",
-    "Backstory info/Grupos/Grupos.md",
-    "Templates/Orden gremial.md",
-    "Sacerdote.md",
-    "Agenda_Svitanie_revision_A02.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Diócesis.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Diócesis.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Cirio.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Ministerios.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Sanidad.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Política Territorial.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Justicia.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Educación.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Economía.md",
-    "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Defensa.md",
     "A02_Ministerios",
     "Backstory info/Grupos/Profesiones",
     "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Orden del Sudario",
@@ -231,8 +245,6 @@
     "Images/Lirio de Plata.png",
     "Images/Lirio de Plata logo.png",
     "Images/Lucero del Alba logo.png",
-    "Svitanie_fichas_preliminares_2026-12-13/Svitanie_preliminar/G Ordenes y Noditas",
-    "Backstory info/Grupos/Noditas/Hambrientos/Vampiros/_Jerarquía Vampiros.canvas",
     "Images/19_Cassiel_4.1.png",
     "Images/19_Cassiel_2.1.png",
     "Backstory info/Grupos/aaaaVampiros/_Jerarquía Vampiros.canvas",

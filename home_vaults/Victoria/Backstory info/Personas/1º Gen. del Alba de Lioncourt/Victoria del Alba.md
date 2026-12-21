@@ -28,9 +28,6 @@ L. Residencia:
 L. Destino:
 ---
 
-> [!galeria]+ Etapas del personaje
-> ![[Imagen.png]]
-> *1501*
 > [!galeria|recorte] Etapas del personaje
 > ![[16_Victoria_0.1.png]]
 > *Infancia*
@@ -50,7 +47,7 @@ L. Destino:
 ![[16_Victoria_4.1.png]]
 ### **Victoria — Antigua Noctívaga, Vrykolaka alastora**
 
-Victoria ejerció como cazadora [[Gremio del Noctívago|noctívaga]] de la [[Orden del Lucero del Alba]] junto a [[Jonathan del Alba|Jonathan]], siendo tras unos años ambos destinados a la protección de la familia regente de su ciudad, los [[Familia Bescond|Bescond]]. Tras el matrimonio de su compañero y su retirada como cazador, Victoria se quedó sin dúo con el que poder ejercer como [[Gremio del Noctívago|noctívaga]], por lo que durante varios años desempeñó labores de reconocimiento, localizando criaturas [[Noditas]] que posteriormente serían abatidas por otros cazadores. Sin embargo, durante una misión que acabó mal, fue capturada por [[Vairae]] y convertida en aquello contra lo que había luchado durante tantos años: una [[Vampiros|vampira]].
+Victoria ejerció como cazadora [[Gremio del Noctívago|noctívaga]] de la [[Orden del Lucero del Alba]] junto a [[Jonathan del Alba|Jonathan]], siendo tras unos años ambos destinados a la protección de la familia regente de su ciudad, los [[Familia Bescond|Bescond]]. Tras el matrimonio de su compañero y su retirada como cazador, Victoria se quedó sin dúo con el que poder ejercer como [[Gremio del Noctívago|noctívaga]], por lo que durante varios años desempeñó labores de reconocimiento, localizando criaturas [[Noditas]] que posteriormente serían abatidas por otros cazadores. Sin embargo, durante una misión que acabó mal, fue capturada por [[Vairae]] y convertida en aquello contra lo que había luchado durante tantos años: una [[Vampiros|vampira]]. 
 
 [[Vairae]] pretendía aprovechar sus conocimientos como [[Gremio del Noctívago|noctívaga]] para descubrir cuánto habían llegado a comprender los cazadores sobre la verdadera naturaleza de los [[Vampiros|vampiros]], así como poner a prueba las capacidades de su nueva creación, [[Alastor Val Astar|Alastor]], un [[Vrykolaka]] [[Alastoras]] surgido de la combinación de un [[Hematófago]] y un [[Liturgo]]]. Obligó a este a convertir a Victoria en su primera [[Lamia Alastora]], pasando así a formar parte del [[Clan Astar]], del que ambos son los únicos integrantes. Con el paso de los años, Victoria y [[Alastor Val Astar|Alastor]] fueron estrechando su relación, hasta que él decidió ascenderla y convertirla en una [[Vrykolaka]] [[Alastoras]] como él, acabando ambos por enamorarse.
 
