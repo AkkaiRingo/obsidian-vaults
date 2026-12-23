@@ -7,7 +7,7 @@ tags:
 
 # Agenda de trabajo de Svitanie
 
-Actualizada: 16 de diciembre de 2026.
+Actualizada: 23 de diciembre de 2026.
 
 ## Leyenda
 
@@ -31,16 +31,18 @@ Estado de documentación (independiente del desarrollo): **Validada**, **Por con
 | A03 | Diócesis y organización territorial | ✅ | Vinculadas a los territorios protegidos por los Faros. | Validada |
 | A04 | Sacerdotes | ✅ | Gobierno de la diócesis. | Validada |
 | A05 | Párrocos | ✅ | Poblaciones menores; subordinados al sacerdote. | Validada |
-| A06 | Regente | 🟡 | Competencias generales definidas; acceso y obligaciones específicas pendientes de A15. | Pendiente de validación |
-| A07 | Diocesanos | ✅ | Cirios; representan a su obispo, normalmente desde Edén. | Por consolidar |
-| A08 | Delegados ministeriales | ✅ | Lazarillos; doble dependencia del sacerdote y diocesano. | Por consolidar |
-| A09 | Conflictos de jurisdicción | ✅ | Escalado a la Cúpula. | Por consolidar |
-| A10 | Lazarillos: condición y obligaciones | ✅ | Servicio público; obligación permanente para huérfanos criados en Faros. Negocios privados sujetos a autorización y compromisos. | Por consolidar |
-| A11 | Cirios e itinerarios profesionales | ✅ | Diocesanos, Llama Sempiterna y excepciones. | Por consolidar |
+| A06 | Regente | 🟡 | Competencias generales definidas; acceso y obligaciones específicas pendientes de A15. Ubicación en Profesiones, afiliaciones a Luminaria y familias nobles; régimen Mixto. | Validada |
+| A07 | Diocesanos | 🟡 | Cirios; representan a su obispo, normalmente desde Edén. Ascenso posible desde Prelado; revisar acceso. Modelo de 56 plazas (8 ministerios × 7 diócesis) como hipótesis de trabajo. | Validada; pendiente de ajuste A11.1 |
+| A08 | Delegados ministeriales | ✅ | Lazarillos; doble dependencia del sacerdote y diocesano. | Validada |
+| A09 | Conflictos de jurisdicción | ✅ | Conflictos raros; ventaja política del sacerdote no implica victoria automática; escalado a la Cúpula. | Validada transversalmente |
+| A10 | Lazarillos: condición y obligaciones | ✅ | Servicio público; obligación permanente para huérfanos criados en Faros. Negocios privados sujetos a autorización y compromisos. Líder vacío y Agrupación Condición institucional provisionales; revisar junto con Cirios y añadir Dataview tras E12. | Validada |
+| A11 | Cirios e itinerarios profesionales | ✅ | Condición vitalicia; itinerarios Prelado (posible ascenso a Diocesano), Llama Sempiterna y excepciones. Líder vacío y Agrupación Condición institucional provisionales; revisar junto con Lazarillos y añadir Dataview tras E12. | Validada; pendiente de ajuste A11.1 |
+| A11.1 | Prelado (nombre provisional) | 🟡 | Cirios ministeriales especializados; plazas flexibles, asesoramiento, inspección, informes, proyectos, asistencia y magia Sempiterna. Hipótesis demográfica: 28 cirios cada 5 años, 14 no militares, 56 plazas de diocesano exigirían rotación media de 20 años. Cifras no canónicas. Completar competencias y jerarquía más adelante. | Parcial; ficha provisional pendiente de validación |
 | A12 | Damas y Caballeros de la Llama Sempiterna | ✅ | | Por consolidar |
 | A13 | Relación entre la Llama Sempiterna y los noctívagos | ✅ | Métodos y objetivos diferenciados. | Por consolidar |
 | A14 | Percepción pública de los noctívagos | ✅ | Gratitud, temor a la corrupción y aprovechamiento político del miedo. | Por consolidar |
 | A15 | Nobleza y familias nobles | 🟡 | Linajes, títulos, privilegios, sucesión, legitimación y obligaciones de familias regentes. Desarrollo posterior. | Pendiente |
+| A16 | Profesión clerical inferior | ⬜ | Lazarillos al servicio de iglesias y catedrales, por debajo de párrocos y sacerdotes; nombre y funciones pendientes. | Pendiente |
 
 ## B. Faros y noctívagos
 
@@ -121,7 +123,7 @@ La integración narrativa es transversal a todos los bloques. Los siguientes ide
 | E10 | Nicodemus — Diocesano y regente | ✅ | Diocesano de Política Territorial y regente de Sinar. | No aplica |
 | E11 | Anastasia — Círculo de Aurora | ✅ | | No aplica |
 
-| E12 | Adaptación de fichas existentes | 🟡 | YAML de Persona, galerías, callouts de relación y revisión de afiliaciones y enlaces; conservar biografías. | Pendiente |
+| E12 | Adaptación de fichas existentes | 🟡 | YAML de Persona, galerías, callouts de relación y revisión de afiliaciones y enlaces; conservar biografías. Definir propiedad de condición institucional (Lazarillo/Cirio) y añadir Dataview a ambas fichas. | Pendiente |
 
 ## F. Bloques de trabajo futuros
 
@@ -214,6 +216,9 @@ La integración narrativa es transversal a todos los bloques. Los siguientes ide
 
 ## Documentación y metodología
 
+- Plantilla Profesión validada: hereda Grupo, Agrupación Profesión, tags Grupo y Profesión, Ministerio, Autoridad técnica y Régimen; Dataview de profesionales. Régimen Mixto incluye responsabilidades públicas simultáneas con intereses privados.
+- Al entregar fichas, indicar archivo, ubicación y decisiones o cuestiones pendientes; omitir resúmenes y previews salvo petición expresa.
+
 - Un único tema de desarrollo por respuesta; registrar las demás decisiones sin abrir nuevos debates.
 - Crear fichas de Obsidian de temas confirmados y revisar los bloques anteriores; no inventar información ausente.
 - G09: ficha independiente validada; efectos específicos por criatura pendientes.
@@ -221,6 +226,8 @@ La integración narrativa es transversal a todos los bloques. Los siguientes ide
 ## Próximas decisiones prioritarias
 
 - [x] Validar el papel del Ojo del Crepúsculo como orden de exploración y reconocimiento territorial (B09, C16, D06, D08).
+- [ ] Completar Prelado (A11.1) y profesión clerical inferior (A16) después de consolidar los conceptos existentes.
+- [ ] Revisar clasificación y liderazgo de Lazarillos y Cirios; propiedad de Persona y Dataview en E12.
 - [ ] Desarrollar la nobleza y las familias nobles, incluyendo acceso y obligaciones específicas de la regencia (A15).
 - [x] Confirmada la adscripción de Nicodemus a Política Territorial (E10).
 - [ ] Definir los protocolos de recuperación y tratamiento de fallecidos (B13, C09, F04).
@@ -258,7 +265,7 @@ Orden del Lucero del Alba; El Lucero del Alba; Artes de la Sangre; Asimilación 
 ### Secuencia de consolidación
 
 1. A01: Orden de la Luminaria y La Cúpula (validadas, con corrección de enlaces en Luminaria).
-2. A02–A15: ministerios, jerarquía territorial, cargos, Lazarillos, Cirios, Llama Sempiterna y relación con noctívagos.
+2. A02–A16: continuar por A12; consolidar conceptos ya definidos y aplazar el desarrollo nuevo de A11.1, A15 y A16. Ajustar referencias al itinerario de Prelado en Cirio y Diocesano.
 3. B: Faros, cargos, financiación, formación y organización.
 4. C: profesiones y servicios ya definidos.
 5. D: territorio, transporte y comunicaciones.

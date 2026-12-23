@@ -23,6 +23,8 @@ La Luminaria ejerce el gobierno religioso y civil de [[Svitanie]]. Su autoridad 
 
 El servicio público se integra en la estructura de la orden mediante los [[Lazarillo|lazarillos]] y los [[Cirio|cirios]]. Los [[Faros de la Luminaria|Faros]] y el [[Gremio del Noctívago]] dependen de [[Educación]]; la actividad militar de la [[Damas de la Llama Sempiterna|Llama Sempiterna]] corresponde a [[Defensa]].
 
+Los conflictos de jurisdicción entre las distintas autoridades de la Luminaria son poco frecuentes y habitualmente se resuelven mediante la coordinación entre las partes implicadas. En el ámbito territorial, el [[Sacerdote|sacerdote]] suele contar con una posición política favorable ante estas discrepancias, aunque ello no le otorga autoridad sobre ámbitos ajenos a sus competencias. Los conflictos que no puedan resolverse localmente se elevan a [[La Cúpula]].
+
 ## Grupos miembros
 ```dataview 
 table Agrupación, Líder, Ubicación

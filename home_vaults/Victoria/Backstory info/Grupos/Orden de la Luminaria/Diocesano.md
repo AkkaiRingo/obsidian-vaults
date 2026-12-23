@@ -37,7 +37,7 @@ Los [[Delegado Ministerial|delegados ministeriales]] son [[Lazarillo|lazarillos]
 
 ## Acceso al cargo
 
-La actividad diocesana constituye uno de los itinerarios profesionales de los [[Cirio|cirios]] tras completar su formación, como alternativa al servicio en la [[Damas de la Llama Sempiterna|Llama Sempiterna]]. La mayoría de los obispos de [[La Cúpula]] proceden de esta trayectoria.
+El nombramiento como diocesano constituye una posible progresión profesional de los [[Prelado|prelados]], dentro del itinerario no militar de los [[Cirio|cirios]]. La mayoría de los obispos de [[La Cúpula]] proceden de la actividad diocesana.
 
 > [!narrativa]+ [[Nicodemus del Alba|Nicodemus]] y la reconstrucción de [[Sinar]]
 > [[Nicodemus del Alba|Nicodemus]] optó por la actividad diocesana tras completar su formación como [[Cirio|cirio]]. Su posición como diocesano de [[Política Territorial]] le permitió participar en los procesos de reconstrucción de [[Sinar]] y contribuyó a la recuperación de la regencia familiar. Su caso ilustra cómo la representación ministerial puede coexistir con el ejercicio del cargo de [[Regente|regente]]. Las implicaciones de esta situación se desarrollan en las fichas de [[Regente]] y [[Sacerdote]].
