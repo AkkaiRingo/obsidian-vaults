@@ -7,7 +7,7 @@ tags:
 
 # Agenda de trabajo de Svitanie
 
-Actualizada: 23 de diciembre de 2026.
+Actualizada: 24 de diciembre de 2026.
 
 ## Leyenda
 
@@ -32,15 +32,15 @@ Estado de documentación (independiente del desarrollo): **Validada**, **Por con
 | A04 | Sacerdotes | ✅ | Gobierno de la diócesis. | Validada |
 | A05 | Párrocos | ✅ | Poblaciones menores; subordinados al sacerdote. | Validada |
 | A06 | Regente | 🟡 | Competencias generales definidas; acceso y obligaciones específicas pendientes de A15. Ubicación en Profesiones, afiliaciones a Luminaria y familias nobles; régimen Mixto. | Validada |
-| A07 | Diocesanos | 🟡 | Cirios; representan a su obispo, normalmente desde Edén. Ascenso posible desde Prelado; revisar acceso. Modelo de 56 plazas (8 ministerios × 7 diócesis) como hipótesis de trabajo. | Validada; pendiente de ajuste A11.1 |
+| A07 | Diocesanos | 🟡 | Cirios; representan a su obispo, normalmente desde Edén. Ascenso posible desde Prelado; revisar acceso. Modelo de 56 plazas (8 ministerios × 7 diócesis) como hipótesis de trabajo. | Validada; ajuste de acceso acordado en A11.1 (incorporación local no verificada) |
 | A08 | Delegados ministeriales | ✅ | Lazarillos; doble dependencia del sacerdote y diocesano. | Validada |
 | A09 | Conflictos de jurisdicción | ✅ | Conflictos raros; ventaja política del sacerdote no implica victoria automática; escalado a la Cúpula. | Validada transversalmente |
 | A10 | Lazarillos: condición y obligaciones | ✅ | Servicio público; obligación permanente para huérfanos criados en Faros. Negocios privados sujetos a autorización y compromisos. Líder vacío y Agrupación Condición institucional provisionales; revisar junto con Cirios y añadir Dataview tras E12. | Validada |
-| A11 | Cirios e itinerarios profesionales | ✅ | Condición vitalicia; itinerarios Prelado (posible ascenso a Diocesano), Llama Sempiterna y excepciones. Líder vacío y Agrupación Condición institucional provisionales; revisar junto con Lazarillos y añadir Dataview tras E12. | Validada; pendiente de ajuste A11.1 |
-| A11.1 | Prelado (nombre provisional) | 🟡 | Cirios ministeriales especializados; plazas flexibles, asesoramiento, inspección, informes, proyectos, asistencia y magia Sempiterna. Hipótesis demográfica: 28 cirios cada 5 años, 14 no militares, 56 plazas de diocesano exigirían rotación media de 20 años. Cifras no canónicas. Completar competencias y jerarquía más adelante. | Parcial; ficha provisional pendiente de validación |
-| A12 | Damas y Caballeros de la Llama Sempiterna | ✅ | | Por consolidar |
-| A13 | Relación entre la Llama Sempiterna y los noctívagos | ✅ | Métodos y objetivos diferenciados. | Por consolidar |
-| A14 | Percepción pública de los noctívagos | ✅ | Gratitud, temor a la corrupción y aprovechamiento político del miedo. | Por consolidar |
+| A11 | Cirios e itinerarios profesionales | ✅ | Condición vitalicia; itinerarios Prelado (posible ascenso a Diocesano), Llama Sempiterna y excepciones. Líder vacío y Agrupación Condición institucional provisionales; revisar junto con Lazarillos y añadir Dataview tras E12. | Validada; ajuste de itinerario acordado en A11.1 (incorporación local no verificada) |
+| A11.1 | Prelado (nombre provisional) | 🟡 | Cirios ministeriales especializados; plazas flexibles, asesoramiento, inspección, informes, proyectos, asistencia y magia Sempiterna. Hipótesis demográfica: 28 cirios cada 5 años, 14 no militares, 56 plazas de diocesano exigirían rotación media de 20 años. Cifras no canónicas. Completar competencias y jerarquía más adelante. | Parcial; ficha provisional validada |
+| A12 | Damas y Caballeros de la Llama Sempiterna | ✅ | | Validada |
+| A13 | Relación entre la Llama Sempiterna y los noctívagos | ✅ | Métodos y objetivos diferenciados; apartados acordados para Llama Sempiterna y Gremio del Noctívago. Conservar íntegramente el apartado al regenerar el gremio. | Validada transversalmente |
+| A14 | Percepción pública de los noctívagos | ✅ | Gratitud, temor a la corrupción y aprovechamiento político del miedo; no se establece campaña deliberada de desprestigio. Apartado y callout secreto acordados para Gremio del Noctívago; conservar al regenerarlo. | Validada transversalmente |
 | A15 | Nobleza y familias nobles | 🟡 | Linajes, títulos, privilegios, sucesión, legitimación y obligaciones de familias regentes. Desarrollo posterior. | Pendiente |
 | A16 | Profesión clerical inferior | ⬜ | Lazarillos al servicio de iglesias y catedrales, por debajo de párrocos y sacerdotes; nombre y funciones pendientes. | Pendiente |
 
@@ -265,8 +265,8 @@ Orden del Lucero del Alba; El Lucero del Alba; Artes de la Sangre; Asimilación 
 ### Secuencia de consolidación
 
 1. A01: Orden de la Luminaria y La Cúpula (validadas, con corrección de enlaces en Luminaria).
-2. A02–A16: continuar por A12; consolidar conceptos ya definidos y aplazar el desarrollo nuevo de A11.1, A15 y A16. Ajustar referencias al itinerario de Prelado en Cirio y Diocesano.
-3. B: Faros, cargos, financiación, formación y organización.
+2. A02–A14: consolidación validada; A11.1 provisional, A15 y A16 aplazados. Ajustes de Prelado en Cirio y Diocesano acordados.
+3. B: prioridad actual, comenzar por B01. Faros, cargos, financiación, formación y organización. Al consolidar Gremio del Noctívago, conservar íntegramente los apartados A13 y A14 acordados e incorporados localmente por el usuario (A14 anunciado).
 4. C: profesiones y servicios ya definidos.
 5. D: territorio, transporte y comunicaciones.
 6. E: actualización formal de fichas existentes; integración narrativa transversal durante todos los bloques.

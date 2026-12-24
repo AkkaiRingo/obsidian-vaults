@@ -4,22 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "82666506d29882eb",
+        "id": "ee5816bdb8043255",
         "type": "tabs",
         "children": [
           {
-            "id": "8f60ed4e0ed925be",
+            "id": "c081d9b3fb38ff09",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Prelado.md",
+                "file": "Agenda_Svitanie_revision_A14.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Prelado"
+              "title": "Agenda_Svitanie_revision_A14"
             }
           }
         ]
@@ -186,11 +188,16 @@
       "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
     }
   },
-  "active": "8f60ed4e0ed925be",
+  "active": "c081d9b3fb38ff09",
   "lastOpenFiles": [
-    "Backstory info/Grupos/Orden de la Luminaria/Cirio.md",
-    "Prelado.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Gremio del Noctívago/Gremio del Noctívago.md",
     "Agenda_Svitanie_revision_A11.md",
+    "Agenda_Svitanie_revision_A14.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Damas de la Llama Sempiterna.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Prelado.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Sacerdote.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Párroco.md",
+    "Backstory info/Grupos/Orden de la Luminaria/Cirio.md",
     "Backstory info/Grupos/Orden de la Luminaria/Diocesano.md",
     "Backstory info/Grupos/Orden de la Luminaria/Ministerios/Ministerios.md",
     "Backstory info/Grupos/Orden de la Luminaria/Lazarillo.md",
@@ -209,11 +216,7 @@
     "Backstory info/Grupos/Orden de la Luminaria/Maldición del Eclipse.md",
     "Backstory info/Grupos/Orden de la Luminaria/Supresión solar.md",
     "Backstory info/_Notas/Arlene/Backstory.md",
-    "Backstory info/_Notas/Arlene/Arlene notas.md",
     "Backstory info/_Notas/Arlene/Arlene familia.pdf",
-    "Backstory info/Lugares/Lugares.md",
-    "Backstory info/Grupos/Grupos.md",
-    "Backstory info/Personas/1º Gen. del Alba de Lioncourt/1º Gen. del Alba de Lioncourt.md",
     "Backstory info/Grupos/Noditas/Hambrientos/Vampiros/_Jerarquía Vampiros.canvas",
     "A02_Ministerios",
     "Backstory info/Grupos/Profesiones",
