@@ -20,8 +20,15 @@ Los lazarillos son las personas que integran el servicio público ordinario de l
 
 Cualquier persona que se incorpore voluntariamente al servicio público de la [[Orden de la Luminaria|Luminaria]] adquiere la condición de lazarillo al comenzar a ejercer su profesión y puede renunciar a ella abandonando dicho servicio.
 
-En cambio, los huérfanos criados en los [[Faros de la Luminaria|Faros]] que no se incorporen a los [[Cirio|cirios]] ni al [[Gremio del Noctívago|gremio de noctívagos]] deben permanecer como lazarillos. Esta obligación no les impide cambiar de profesión. Los niños que únicamente reciben escolarización en los [[Faros de la Luminaria|Faros]], sin haber sido acogidos como huérfanos, no están sujetos a esta obligación.
+En cambio, los huérfanos criados en los [[Faros de la Luminaria|Faros]] que no se incorporen a los [[Cirio|cirios]] ni a la profesión de [[Noctívago|noctívago]] deben permanecer como lazarillos. Esta obligación no les impide cambiar de profesión. Los niños que únicamente reciben escolarización en los [[Faros de la Luminaria|Faros]], sin haber sido acogidos como huérfanos, no están sujetos a esta obligación.
 
+## Asignación y formación profesional
+
+Los huérfanos criados en los [[Faros de la Luminaria|Faros]] que no superen las pruebas de acceso a los [[Cirio|cirios]] ni a la profesión de [[Noctívago|noctívago]] reciben una asignación profesional que determina su incorporación al servicio público de la [[Orden de la Luminaria|Luminaria]].
+
+Tras dicha asignación, reciben una formación de carácter fundamentalmente práctico, orientada al aprendizaje de su futuro oficio. Esta formación no se desarrolla necesariamente en los [[Faros de la Luminaria|Faros]], sino en los establecimientos y servicios correspondientes a su actividad profesional.
+
+La asignación inicial no determina de manera definitiva su trayectoria profesional, pues los lazarillos pueden cambiar de oficio a lo largo de su vida sin abandonar su condición institucional.
 ## Actividad profesional
 
 Los lazarillos desempeñan oficios y funciones administrativas en los distintos [[Ministerios|ministerios]] de la [[Orden de la Luminaria|Luminaria]]. Entre ellos se encuentran los [[Sacerdote|sacerdotes]], los [[Párroco|párrocos]], los [[Delegado Ministerial|delegados ministeriales]] y los [[Prefecto del Faro|prefectos del Faro]], además de trabajadores de los diferentes servicios públicos.

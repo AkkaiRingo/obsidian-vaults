@@ -7,7 +7,7 @@ tags:
 
 # Agenda de trabajo de Svitanie
 
-Actualizada: 24 de diciembre de 2026.
+Actualizada: 25 de diciembre de 2026.
 
 ## Leyenda
 
@@ -20,7 +20,7 @@ Actualizada: 24 de diciembre de 2026.
 
 Criterio: las propuestas no cuestionadas en la respuesta siguiente se consideran confirmadas; las dudas expresas permanecen abiertas.
 
-Estado de documentación (independiente del desarrollo): **Validada**, **Por consolidar**, **Parcial**, **No aplica**. Una nota existente en la copia antigua o en el paquete preliminar no equivale a una ficha validada.
+Estado de documentación (independiente del desarrollo): **Validada**, **Por consolidar**, **Parcial**, **Pendiente**, **Redactada; pendiente de validación**, **No aplica**. Una nota existente en la copia antigua o en el paquete preliminar no equivale a una ficha validada.
 
 ## A. Gobierno y organización social
 
@@ -40,7 +40,7 @@ Estado de documentación (independiente del desarrollo): **Validada**, **Por con
 | A11.1 | Prelado (nombre provisional) | 🟡 | Cirios ministeriales especializados; plazas flexibles, asesoramiento, inspección, informes, proyectos, asistencia y magia Sempiterna. Hipótesis demográfica: 28 cirios cada 5 años, 14 no militares, 56 plazas de diocesano exigirían rotación media de 20 años. Cifras no canónicas. Completar competencias y jerarquía más adelante. | Parcial; ficha provisional validada |
 | A12 | Damas y Caballeros de la Llama Sempiterna | ✅ | | Validada |
 | A13 | Relación entre la Llama Sempiterna y los noctívagos | ✅ | Métodos y objetivos diferenciados; apartados acordados para Llama Sempiterna y Gremio del Noctívago. Conservar íntegramente el apartado al regenerar el gremio. | Validada transversalmente |
-| A14 | Percepción pública de los noctívagos | ✅ | Gratitud, temor a la corrupción y aprovechamiento político del miedo; no se establece campaña deliberada de desprestigio. Apartado y callout secreto acordados para Gremio del Noctívago; conservar al regenerarlo. | Validada transversalmente |
+| A14 | Percepción pública de los noctívagos | ✅ | Gratitud, temor a la corrupción y aprovechamiento político del miedo; no se establece campaña deliberada de desprestigio. Apartado y callout secreto validados; trasladar íntegramente a Noctívago al separar profesión y gremio. | Validada transversalmente |
 | A15 | Nobleza y familias nobles | 🟡 | Linajes, títulos, privilegios, sucesión, legitimación y obligaciones de familias regentes. Desarrollo posterior. | Pendiente |
 | A16 | Profesión clerical inferior | ⬜ | Lazarillos al servicio de iglesias y catedrales, por debajo de párrocos y sacerdotes; nombre y funciones pendientes. | Pendiente |
 
@@ -48,12 +48,12 @@ Estado de documentación (independiente del desarrollo): **Validada**, **Por con
 
 | ID | Tema | Estado | Observaciones | Documentación |
 |---|---|---|---|---|---|
-| B01 | Funciones e instalaciones de los Faros | ✅ | Sedes, orfanatos, colegios y academias. La llama repele maldición ambiental, no corrupción adquirida ni todos los Noditas; vampiros pueden habitar ciudades. Los Engendros son repelidos. | Por consolidar |
+| B01 | Funciones e instalaciones de los Faros | ✅ | Sedes, orfanatos, colegios y academias. La llama repele maldición ambiental, no corrupción adquirida ni todos los Noditas; vampiros pueden habitar ciudades. Los Engendros son repelidos. | Redactada; pendiente de validación y revisión complementaria |
 | B02 | Guardián del Faro | ✅ | Líder de la orden. | Por consolidar |
 | B03 | Prefecto del Faro | ✅ | Administración y logística. | Por consolidar |
-| B04 | Financiación de los Faros | ✅ | Ministerio de Educación y familia regente. | Por consolidar |
-| B05 | Orfanatos y crianza de huérfanos | ✅ | | Por consolidar |
-| B06 | Escolarización pública | ✅ | | Por consolidar |
+| B04 | Financiación de los Faros | ✅ | Ministerio de Educación y familia regente. | Redactada; pendiente de validación y revisión complementaria |
+| B05 | Orfanatos y crianza de huérfanos | ✅ | | Redactada; pendiente de validación y revisión complementaria |
+| B06 | Escolarización pública | ✅ | | Redactada; pendiente de validación y revisión complementaria |
 | B07 | Academias de noctívagos y especialización | ✅ | Transferencias entre Faros. | Por consolidar |
 | B08 | Asignación y formación de Lazarillos | ✅ | Formación práctica en instalaciones del oficio. | Por consolidar |
 | B09 | Colaboración y funciones adicionales de las siete órdenes | ✅ | Ojo del Crepúsculo: exploración, rastreo, ecología y reconocimiento; colaboración con las demás órdenes. | Por consolidar |
@@ -61,6 +61,29 @@ Estado de documentación (independiente del desarrollo): **Validada**, **Por con
 | B11 | Situación excepcional de Lioncourt | ✅ | Faro provisional ampliado con el tiempo. | Por consolidar |
 | B12 | División del Lucero del Alba | 📖 | Mayoría a Sinar; noctívagos de primera generación permanecen en Lioncourt. Autoridad entre sedes pendiente. | Parcial |
 | B13 | Trabajo en parejas y recuperación de compañeros fallecidos | 🟡 | Recuperar compañero; si imposible, contención temporal, informar y solicitar recuperación. Protección espiritual pendiente. | Pendiente |
+
+### Planificación documental del bloque B
+
+Trabajar por fichas completas, conservando los identificadores y estados de desarrollo de la tabla anterior. Un punto solo se considera completamente documentado tras validar la ficha principal y revisar las implicaciones complementarias pertinentes. Al comenzar cada bloque, acordar su planificación documental antes de redactar. Una cuestión abierta puede quedar documentada y validada mediante un TODO sin cerrar su desarrollo.
+
+| Orden | Ficha | Puntos principales | Revisión complementaria | Estado de la ficha |
+|---|---|---|---|---|
+| 1 | Faros de la Luminaria | B01, B04, B05, B06 | B02, B03, B07, B08, B11 | Redactada; pendiente de validación |
+| 2 | Guardián del Faro | B02 | B12 | Por consolidar |
+| 3 | Prefecto del Faro | B03, B04 | | Por consolidar |
+| 4 | Gremio del Noctívago | B09, A13 | B07, B12 | Por consolidar |
+| 5 | Noctívago | B07, B13, A14 | B09 (prácticas comunes) | Nueva ficha pendiente |
+| 6 | Lazarillo | B08 | B05 | Ampliación pendiente |
+| 7 | Sinar | B10 | B11, B12 | Ampliación pendiente |
+| 8 | Faro del Lucero del Alba | B11, B12 | B10 | Por consolidar |
+| 9 | Orden del Lucero del Alba | B12 | B10 | Revisión pendiente |
+
+Revisiones complementarias: Regente (B04), Cirio (B05), Educación (B06), Lioncourt (B10–B11), Custodio del camposanto y Clavo de la Quietud (B13). Las competencias particulares de las siete órdenes (B09) se revisarán en G; aquí se documentará su colaboración general. No duplicar contenido ya validado.
+
+Decisiones confirmadas:
+- Separar Gremio del Noctívago (organización) de Noctívago (profesión). Mantener A13 en el gremio y trasladar A14 íntegramente a la profesión. Revisar enlaces según su significado y registrar la migración de Profesión y Afiliación en E12; no modificar todavía las fichas de personajes.
+- Mantener la historia de Sinar en su ficha de Lugares, sin crear ficha de evento independiente.
+- Añadir en Faro del Lucero del Alba (actualmente Lioncourt) un TODO sobre nomenclatura geográfica e individualización de los Faros de Lioncourt y Sinar; revisar enlaces y propiedades antes de renombrar. No renombrar todavía.
 
 ## C. Gremios, profesiones y servicios
 
@@ -266,7 +289,7 @@ Orden del Lucero del Alba; El Lucero del Alba; Artes de la Sangre; Asimilación 
 
 1. A01: Orden de la Luminaria y La Cúpula (validadas, con corrección de enlaces en Luminaria).
 2. A02–A14: consolidación validada; A11.1 provisional, A15 y A16 aplazados. Ajustes de Prelado en Cirio y Diocesano acordados.
-3. B: prioridad actual, comenzar por B01. Faros, cargos, financiación, formación y organización. Al consolidar Gremio del Noctívago, conservar íntegramente los apartados A13 y A14 acordados e incorporados localmente por el usuario (A14 anunciado).
+3. B: prioridad actual; seguir la planificación por fichas del bloque B. Conservar íntegramente A13 en Gremio del Noctívago y A14 en Noctívago, ya acordados e incorporados localmente por el usuario.
 4. C: profesiones y servicios ya definidos.
 5. D: territorio, transporte y comunicaciones.
 6. E: actualización formal de fichas existentes; integración narrativa transversal durante todos los bloques.

@@ -1,7 +1,9 @@
 ---
 Género: Hombre
 Raza: Orco
-Profesión: "[[Gremio del Noctívago|Noctívago]]"
+Profesión:
+  - "[[Gremio del Noctívago|Noctívago]]"
+  - "[[Guardián del Faro]]"
 Lugar: "[[Lioncourt]]"
 F. Paternales:
   - N/A

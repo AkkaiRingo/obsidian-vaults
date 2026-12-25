@@ -3,7 +3,7 @@ Género: Hombre
 Raza: Humano
 Profesión:
   - "[[Lazarillo]]"
-  - Administrador
+  - "[[Prefecto del Faro]]"
 Lugar: "[[Lioncourt]]"
 F. Paternales:
   - N/A

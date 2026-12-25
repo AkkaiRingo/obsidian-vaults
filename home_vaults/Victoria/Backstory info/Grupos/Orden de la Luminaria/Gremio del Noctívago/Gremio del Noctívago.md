@@ -4,58 +4,79 @@ Agrupación: Gremio
 Afiliación:
   - "[[Orden de la Luminaria]]"
 Ubicación: "[[Svitanie]]"
-Miembros:
 aliases:
-  - Noctívago
-  - Noctívagos
-  - noctívago
-  - noctívagos
-  - Noctívaga
-  - Noctívagas
-  - noctívaga
-  - noctívagas
+  - Gremio de Noctívagos
+  - gremio de noctívagos
 tags:
   - "#Grupo"
 ---
 
+El Gremio del Noctívago es la organización de la [[Orden de la Luminaria|Luminaria]] dedicada al estudio y la caza especializada de [[Noditas]], así como a la investigación de la [[Maldición del Eclipse|maldición]]. Sus integrantes ejercen la profesión de [[Noctívago|noctívago]].
+
+## Origen
+
+El gremio fue fundado originalmente por [[Penélope]] y [[Ismael Orellana]].
+
+> [!todo]+ Historia del gremio
+> Desarrollar las circunstancias de su fundación y su evolución institucional.
+> #TODO
+
+## Organización y gobierno
+
+El gremio depende del ministerio de [[Educación]], dirigido por [[Ismael Orellana]], y se organiza en siete órdenes especializadas. Dispone de autonomía técnica y operativa en el ejercicio de sus competencias, dentro de la estructura de la [[Orden de la Luminaria|Luminaria]].
+
+Las órdenes tienen sus sedes en los [[Faros de la Luminaria|Faros]], donde desarrollan sus actividades de investigación, formación y caza. La dirección local corresponde al [[Guardián del Faro|guardián]], asistido en la gestión administrativa por el [[Prefecto del Faro|prefecto]].
+
+## Órdenes
+
+Cada orden se especializa en una de las siete categorías de [[Noditas]] y posee una reliquia que forma parte de su identidad. La especialización determina sus principales ámbitos de investigación y actuación, sin impedir que sus integrantes intervengan frente a otras amenazas.
+
 ![[Ordenes del gremio de noctívagos.png]]
 
-```dataview 
-table Especialidad, Reliquia, Apellido, Ubicación
-from #Gremio 
-where startswith(file.folder, this.file.folder)
-sort Agrupación ASC
-SORT
-choice(Especialidad = [[Hambrientos]], "1",
-choice(Especialidad = [[Malditos]], "2",
-choice(Especialidad = [[Inmateriales]], "3",
-choice(Especialidad = [[Bestias]], "4",
-choice(Especialidad = [[Engendros]], "5",
-choice(Especialidad = [[Consumidos]], "6",
-choice(Especialidad = [[Cultistas]], "7", "other"
-)))))))
+```dataview
+TABLE Especialidad, Reliquia, Apellido, Ubicación
+FROM #Gremio
+WHERE Agrupación = "Orden" AND contains(Afiliación, this.file.link)
+SORT choice(Especialidad = [[Hambrientos]], 1,
+choice(Especialidad = [[Malditos]], 2,
+choice(Especialidad = [[Inmateriales]], 3,
+choice(Especialidad = [[Bestias]], 4,
+choice(Especialidad = [[Engendros]], 5,
+choice(Especialidad = [[Consumidos]], 6,
+choice(Especialidad = [[Cultistas]], 7, 8))))))) ASC
 ```
 
-#TODO 
-Fundado originalmente por [[Penélope]] y el propio [[Ismael Orellana]]. 
-## Examen [[Gremio del Noctívago|Noctívago]]
-Parte del examen de [[Gremio del Noctívago|Noctívagos]] es ver si son resistentes a las toxinas que se inyectan en el cuerpo para poder hacer sus técnicas. Hace que automáticamente suspendas. Pero no está permitido hacer la prueba antes del examen porque está prohibido hacer el ritual con menores. Se justifica así como para proteger a la gente (porque sí sale muy muy mal podrían hasta morir), pero en realidad es para no arriesgarse a "contaminar" a ningún potencial [[Cirio]].
+## Colaboración entre órdenes
+
+Las siete órdenes comparten una finalidad común y colaboran cuando una investigación, una amenaza o una operación requiere competencias de distintas especialidades. La distribución territorial de sus sedes no limita su actuación a las inmediaciones de sus respectivos [[Faros de la Luminaria|Faros]].
+
+Además de la caza de [[Noditas]], las órdenes desarrollan funciones complementarias de investigación, asistencia especializada, exploración y mantenimiento de los medios de protección frente a la [[Maldición del Eclipse|maldición]]. Estas competencias pueden ponerse al servicio de otros [[Faros de la Luminaria|Faros]] y órdenes mediante la asignación de especialistas y la colaboración en operaciones conjuntas.
+
+Las órdenes comparten conocimientos y prácticas cuando resultan aplicables a otras especialidades. La distribución concreta de competencias y las particularidades de cada orden se recogen en sus respectivas fichas.
 
 ## Relación con la [[Damas de la Llama Sempiterna|Llama Sempiterna]]
 
-A diferencia de la [[Damas de la Llama Sempiterna|Llama Sempiterna]], cuya actividad depende de [[Defensa]], los noctívagos desarrollan su labor bajo la dirección de [[Educación]], combinando la caza especializada de [[Noditas]] con su estudio y la investigación de la [[Maldición del Eclipse|maldición]].
+A diferencia de la [[Damas de la Llama Sempiterna|Llama Sempiterna]], cuya actividad depende de [[Defensa]], los [[Noctívago|noctívagos]] desarrollan su labor bajo la dirección de [[Educación]], combinando la caza especializada de [[Noditas]] con su estudio y la investigación de la [[Maldición del Eclipse|maldición]].
 
-Mientras que la [[Damas de la Llama Sempiterna|Llama Sempiterna]] intenta acallar la oscuridad con una luz brillante y aplastante, los noctívagos vagan en la oscuridad para encontrar su núcleo y arrancarlo de raíz.
+Mientras que la [[Damas de la Llama Sempiterna|Llama Sempiterna]] intenta acallar la oscuridad con una luz brillante y aplastante, los [[Noctívago|noctívagos]] vagan en la oscuridad para encontrar su núcleo y arrancarlo de raíz.
 
 Esta diferencia de filosofía origina una rivalidad entre ambos colectivos, pese al carácter complementario de sus actividades y a la necesidad de colaborar en determinadas operaciones.
 
-## Percepción pública
+## Miembros actuales
 
-La población de [[Svitanie]] mantiene una actitud ambivalente hacia los noctívagos. Aunque reconoce la importancia de su labor y agradece la protección que proporcionan frente a los [[Noditas]], existe cierta reticencia a relacionarse con ellos debido a las prácticas mágicas que emplean y al riesgo de corrupción al que se exponen.
+```dataview
+TABLE WITHOUT ID file.link AS Nombre, Profesión, row["L. Destino"] AS Destino, Estado, embed(imagen) AS Retrato
+FROM #Persona
+WHERE contains(Afiliación, this.file.link)
+SORT file.name ASC
+```
 
-En contraste con la admiración que suscita la [[Damas de la Llama Sempiterna|Llama Sempiterna]], los noctívagos despiertan una mezcla de respeto, gratitud, temor y desconfianza.
+## Antiguos miembros
 
-> [!secreto]- Aprovechamiento político del temor
-> La [[Orden de la Luminaria|Luminaria]] se beneficia políticamente del temor que despiertan los noctívagos, pues contribuye a reforzar la percepción de la magia [[Sempiterna]] como una alternativa segura frente a la magia [[Efímera]].
->
-> Aunque depende de la labor de los noctívagos, la institución no tiene especial interés en erradicar por completo la desconfianza que suscitan entre la población.
+```dataview
+TABLE WITHOUT ID file.link AS Nombre, Estado, embed(imagen) AS Retrato
+FROM #Persona
+WHERE contains(row["Afiliación anterior"], this.file.link)
+AND !contains(Afiliación, this.file.link)
+SORT file.name ASC
+```

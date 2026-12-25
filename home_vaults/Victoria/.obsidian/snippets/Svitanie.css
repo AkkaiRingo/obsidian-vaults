@@ -1,23 +1,25 @@
-/* Svitanie v7 — Prism / Raven */
+/* Svitanie v8 — Prism / Raven */
 .callout[data-callout="narrativa"] { --sv-color: 155,100,210; --callout-color: 155,100,210 !important; --callout-icon: lucide-book-open; }
 .callout[data-callout="relacion"] { --sv-color: 200,85,130; --callout-color: 200,85,130 !important; --callout-icon: lucide-heart; }
 .callout[data-callout="interpretacion"] { --sv-color: 50,155,155; --callout-color: 50,155,155 !important; --callout-icon: lucide-drama; }
 .callout[data-callout="secreto"] { --sv-color: 190,65,65; --callout-color: 190,65,65 !important; --callout-icon: lucide-eye-off; }
 .callout[data-callout="todo"] { --sv-color: 215,160,50; --callout-color: 215,160,50 !important; --callout-icon: lucide-clipboard-list; }
+.callout[data-callout="contexto"] { --sv-color: 150,150,160; --callout-color: 150,150,160 !important; --callout-icon: lucide-info; }
+.callout[data-callout="superficie"] { --sv-color: 121,155,135; --callout-color: 121,155,135 !important; --callout-icon: lucide-sun; }
+.callout[data-callout="submundo"] { --sv-color: 121,139,194; --callout-color: 121,139,194 !important; --callout-icon: lucide-moon; }
 
-body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"]) {
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"], [data-callout="contexto"], [data-callout="superficie"], [data-callout="submundo"]) {
  background: rgba(var(--sv-color), .09) !important;
  border: 1px solid rgba(var(--sv-color), .55) !important;
  border-radius: 8px !important;
  box-shadow: none !important;
  padding: 10px 12px !important;
 }
-body .callout[style] { /* no global overrides */ }
-body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"]) > :is(.callout-title,.callout-content) {
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"], [data-callout="contexto"], [data-callout="superficie"], [data-callout="submundo"]) > :is(.callout-title,.callout-content) {
  background: transparent !important; border: 0 !important; box-shadow: none !important; outline: none !important; border-radius: 0 !important; padding: 0 !important;
 }
-body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"]) > .callout-title :is(.callout-title-inner,.callout-icon,.callout-fold,svg) { color: rgb(var(--sv-color)) !important; }
-body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"]) > .callout-content > p:first-child { margin-top: .65em; }
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"], [data-callout="contexto"], [data-callout="superficie"], [data-callout="submundo"]) > .callout-title :is(.callout-title-inner,.callout-icon,.callout-fold,svg) { color: rgb(var(--sv-color)) !important; }
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"], [data-callout="contexto"], [data-callout="superficie"], [data-callout="submundo"]) > .callout-content > p:first-child { margin-top: .65em; }
 /* Reading mode: float paragraph wrapper when image stands alone. */
 .markdown-rendered p:has(> .image-embed[alt^="right"]:only-child) { float: right; width: fit-content; max-width: 42%; margin: .25em 0 1em 1.25em; }
 .markdown-rendered p:has(> .image-embed[alt^="left"]:only-child) { float: left; width: fit-content; max-width: 42%; margin: .25em 1.25em 1em 0; }
@@ -149,9 +151,9 @@ body .callout[data-callout="galeria"][data-callout-metadata="recorte"] .image-em
 }
 
 /* v7 — separation only on expanded callouts with content. */
-body .callout[data-callout]:not([data-callout="ilustracion"]):not([data-callout="galeria"]):not(.is-collapsed) > .callout-content:not(:empty) {
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"], [data-callout="contexto"], [data-callout="superficie"], [data-callout="submundo"]):not(.is-collapsed) > .callout-content:not(:empty) {
   margin-top: 8px !important;
 }
-body .callout[data-callout]:not([data-callout="ilustracion"]):not([data-callout="galeria"]) > .callout-content > :first-child {
+body .callout:is([data-callout="narrativa"],[data-callout="relacion"],[data-callout="interpretacion"],[data-callout="secreto"],[data-callout="todo"], [data-callout="contexto"], [data-callout="superficie"], [data-callout="submundo"]) > .callout-content > :first-child {
   margin-top: 0 !important;
 }

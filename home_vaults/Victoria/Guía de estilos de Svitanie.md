@@ -3,17 +3,20 @@ aliases:
   - Guía CSS
   - README Svitanie CSS
 ---
-Guía de referencia del fragmento `Svitanie.css` (v5), probado con Prism 3.6.0, esquema Raven y modo oscuro.
+Guía de referencia del fragmento `Svitanie.css` (v8), probado con Prism 3.6.0, esquema Raven y modo oscuro.
 
 ## Callouts personalizados
 
 | Tipo | Color | Uso |
 | --- | --- | --- |
-| `narrativa` | Morado | Contexto narrativo y relaciones entre instituciones. |
+| `narrativa` | Morado | Acontecimientos y circunstancias relevantes para la historia de los personajes. |
 | `relacion` | Rosa | Relaciones personales, especialmente con [[Victoria del Alba\|Victoria]]. |
 | `interpretacion` | Turquesa | Indicaciones para interpretar NPCs. |
 | `secreto` | Rojo | Información reservada al DJ. |
 | `todo` | Ámbar | Cuestiones pendientes de definir. |
+| `contexto` | Gris plateado (#9696A0) | Información complementaria, etimologías, referencias e inspiraciones. |
+| `superficie` | Verde salvia (#799B87) | Conocimiento, creencias o versiones de la sociedad mortal. |
+| `submundo` | Azul violáceo (#798BC2) | Conocimiento, creencias o versiones de la sociedad de los noditas. |
 | `galeria` | Gris plateado | Galerías de imágenes. |
 | `ilustracion` | Invisible | Texto justificado junto a una imagen. |
 
@@ -33,17 +36,60 @@ Guía de referencia del fragmento `Svitanie.css` (v5), probado con Prism 3.6.0, 
 > Secretos e intenciones ocultas.
 
 > [!todo]+ Pendiente de definir
-> #TODO
 > Descripción de la cuestión pendiente.
+> #TODO
+
+> [!contexto]- Etimología
+> Información complementaria sobre el origen de un nombre.
+
+> [!superficie]+ Versión de los mortales
+> Interpretación conocida por la sociedad mortal.
+
+> [!submundo]+ Versión de la sociedad vampírica
+> Interpretación conocida por la sociedad vampírica.
 ```
 
+> [!narrativa]+ Contexto narrativo
+> Información relevante para la historia.
+
+> [!relacion]+ Relación con [[Victoria del Alba|Victoria]]
+> Recuerdos compartidos, sentimientos y actitud hacia Victoria.
+
+> [!interpretacion]+ Interpretación del personaje
+> Gestos, forma de hablar y motivaciones del NPC.
+
+> [!secreto]- Información reservada al DJ
+> Secretos e intenciones ocultas.
+
+> [!todo]+ Pendiente de definir
+> Descripción de la cuestión pendiente.
+> #TODO
+
+> [!contexto]- Etimología
+> Información complementaria sobre el origen de un nombre.
+
+> [!superficie]+ Versión de los mortales
+> Interpretación conocida por la sociedad mortal.
+
+> [!submundo]+ Versión de la sociedad vampírica
+> Interpretación conocida por la sociedad vampírica.
 ### Plegado
 
 - `[!narrativa]`: no plegable.
 - `[!narrativa]+`: plegable, abierto inicialmente.
 - `[!narrativa]-`: plegable, cerrado inicialmente.
 
-Los signos funcionan también con otros tipos de callout. Por defecto, dejar abiertos los narrativos, relaciones, interpretación y TODO; cerrar los secretos. Plegar un secreto no restringe el acceso a su contenido.
+Los signos funcionan también con otros tipos de callout. Por defecto, dejar abiertos los narrativos, relaciones, interpretación y TODO; cerrar los secretos y el contexto secundario. Dejar abiertas las perspectivas de superficie y submundo. Plegar un secreto no restringe el acceso a su contenido.
+
+### Perspectivas de la realidad
+
+Introducir los hechos compartidos en una sección ordinaria y presentar las versiones de cada sociedad mediante los callouts `superficie` y `submundo`, consecutivos cuando ambas perspectivas sean relevantes. No es obligatorio utilizar ambos juntos. Ninguno tiene prioridad sobre el otro ni implica que su contenido sea verdadero o falso.
+
+El callout `secreto` se reserva para información oculta que deba conocer el DJ. La información conocida por los vampiros pero desconocida por los mortales no constituye necesariamente un secreto en el submundo. Cuando exista una realidad oculta distinta de las versiones conocidas, puede añadirse un callout `secreto` independiente.
+
+### Estilo y compatibilidad
+
+Los nuevos iconos son `lucide-info` (contexto), `lucide-sun` (superficie) y `lucide-moon` (submundo). Los ocho callouts textuales personalizados comparten el mismo tratamiento de borde, fondo y separación de 8 px entre título y contenido cuando están desplegados. Los selectores de v8 limitan estas reglas a los tipos personalizados, dejando intactos los callouts nativos de Obsidian, incluido `info`. Las galerías e ilustraciones conservan sus estilos específicos.
 
 ## Texto junto a una imagen
 
